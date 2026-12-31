@@ -1,0 +1,104 @@
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+  src: url('/node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2') format('woff2');
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #15162b;
+  color: #f3e3c3;
+  font-family: system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#frame {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 1080px;
+  height: 1920px;
+  transform-origin: top left;
+}
+
+#stage {
+  display: block;
+  width: 1080px;
+  height: 1920px;
+}
+
+/* 3D pages stack a WebGL canvas, a paper-grain layer and the SVG overlay. */
+#gl,
+#grain,
+#gl ~ #stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1080px;
+  height: 1920px;
+}
+
+#grain {
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  opacity: 0;
+}
+
+#ui {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  background: #0f1020;
+  font-size: 14px;
+}
+
+#ui button {
+  width: 44px;
+  height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: #f5b041;
+  color: #2b2d5b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#ui input[type='range'] {
+  flex: 1;
+  min-width: 80px;
+}
+
+#ui #time {
+  min-width: 118px;
+  font-variant-numeric: tabular-nums;
+}
+
+#ui label {
+  white-space: nowrap;
+}
+
+/* Export mode: the frame alone, at its exact size. */
+html.render,
+html.render body {
+  background: #000;
+}
+
+html.render #frame {
+  left: 0;
+  transform: none !important;
+}
+
+html.render #ui {
+  display: none;
+}

@@ -1,0 +1,4132 @@
+{
+ "updated": "2026-12-30",
+ "sounds": [
+  {
+   "id": "amb-courtyard-dusk",
+   "ar": "فناء البيت وقت الغروب",
+   "group": "home-ambience",
+   "kind": "loop",
+   "file": "assets/sfx/home-ambience/amb-courtyard-dusk.wav",
+   "sec": 12.4,
+   "sha256": "f3555f8c22e032cf2360c9faaf48ce54292aeec79f2d439e9e1ee5d8c4830d07",
+   "title": "Bugs at night Kauai.wav",
+   "by": "tec studios",
+   "page": "https://freesound.org/s/222640/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    14.2
+   ]
+  },
+  {
+   "id": "amb-courtyard-afternoon",
+   "ar": "فناء البيت في عصر حارّ",
+   "group": "home-ambience",
+   "kind": "loop",
+   "file": "assets/sfx/home-ambience/amb-courtyard-afternoon.wav",
+   "sec": 14.3,
+   "sha256": "5150965db59951735df5608edbbfe593669b4b03f276cd37e3ba863bcba74bc6",
+   "title": "evening cicadas.MP3",
+   "by": "Phinster",
+   "page": "https://freesound.org/s/243044/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    16.3
+   ]
+  },
+  {
+   "id": "amb-courtyard-morning",
+   "ar": "فناء البيت صباحًا",
+   "group": "home-ambience",
+   "kind": "loop",
+   "file": "assets/sfx/home-ambience/amb-courtyard-morning.wav",
+   "sec": 22.1,
+   "sha256": "22ca3983b9e53355a652a064924d8ae969e46a255e643bfc7a4735e28b5a79bb",
+   "title": "Forest Birds singing",
+   "by": "Maxyspb",
+   "page": "https://freesound.org/s/427085/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    23.8
+   ]
+  },
+  {
+   "id": "amb-rain-window",
+   "ar": "مطر على النافذة من الداخل",
+   "group": "home-ambience",
+   "kind": "loop",
+   "file": "assets/sfx/home-ambience/amb-rain-window.wav",
+   "sec": 18.8,
+   "sha256": "72c9260fc0d40f5e7dd44689fbe0dff220f39932025035d09336a2adcdd0ea57",
+   "title": "rain - outside window.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398741/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.5,
+    21.8
+   ]
+  },
+  {
+   "id": "lantern-door",
+   "ar": "باب الفانوس الصغير",
+   "group": "home-lantern",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-lantern/lantern-door.wav",
+   "sec": 1.1,
+   "sha256": "cb397ca274a68675ef1d0596b2b9704a1ddd80919d384d0ba2f6440a7ff19708",
+   "title": "wood stove latch.wav",
+   "by": "adeluc4",
+   "page": "https://freesound.org/s/125343/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    4.3,
+    5.4
+   ],
+   "where": "لقطة 2 من كل حلقة"
+  },
+  {
+   "id": "lantern-ignite",
+   "ar": "اشتعال الفانوس",
+   "group": "home-lantern",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-lantern/lantern-ignite.wav",
+   "sec": 1.35,
+   "sha256": "9fa68cb4cf7f8ba224d0d4b68fda910647eb95b91f6343595e6586f1ed3db051",
+   "title": "Match Lighting Candle",
+   "by": "devilqube",
+   "page": "https://freesound.org/s/370362/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    1.35
+   ],
+   "where": "لقطة 2 من كل حلقة"
+  },
+  {
+   "id": "lantern-flame",
+   "ar": "لهب الفانوس الهادئ",
+   "group": "home-lantern",
+   "kind": "loop",
+   "file": "assets/sfx/home-lantern/lantern-flame.wav",
+   "sec": 14.0,
+   "sha256": "5ec6d4d92816afa8c961b0d6342a8e20f83e5ab8090bc4c2652a3a8aab62d3b0",
+   "title": "fire_crackling_oven.WAV",
+   "by": "Fasolt",
+   "page": "https://freesound.org/s/91114/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    16
+   ],
+   "where": "كل مشاهد البيت"
+  },
+  {
+   "id": "lantern-set-down",
+   "ar": "وضع الفانوس على الطاولة",
+   "group": "home-lantern",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-lantern/lantern-set-down.wav",
+   "sec": 0.57,
+   "sha256": "e1c971da0dea668a58a1b4763f19300951991d89463fabe0f6776bb00cc2a76d",
+   "title": "Cup set Down",
+   "by": "aldenroth2",
+   "page": "https://freesound.org/s/272022/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.03,
+    0.6
+   ]
+  },
+  {
+   "id": "transition-in",
+   "ar": "الدخول إلى عالم القصة",
+   "group": "home-lantern",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-lantern/transition-in.wav",
+   "sec": 2.8,
+   "sha256": "b8cc2e8d044d00e93b949cc7d6b73d0cbd2b2b2eb3cd1854c104eba2a2cd314c",
+   "title": "burning air",
+   "by": "sergeeo",
+   "page": "https://freesound.org/s/242721/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    3
+   ],
+   "where": "نهاية لقطة 2 من كل حلقة"
+  },
+  {
+   "id": "transition-out",
+   "ar": "العودة من عالم القصة",
+   "group": "home-lantern",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-lantern/transition-out.wav",
+   "sec": 2.5,
+   "sha256": "d45f520c08a2ee18b83ab9faff8cddfa876f0b249545143743c11a38d7ebd170",
+   "title": "Soft Wind Blowing.wav",
+   "by": "Aeonemi",
+   "page": "https://freesound.org/s/337692/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    6.2,
+    8.7
+   ],
+   "where": "آخر لقطة قصة من كل حلقة"
+  },
+  {
+   "id": "cat-meow",
+   "ar": "مواء قصير",
+   "group": "home-cat",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-cat/cat-meow.wav",
+   "sec": 0.62,
+   "sha256": "72cf321de0e3245fdfc921efd8bdb647d2cc828834a38e2efe273b222bad1e3a",
+   "title": "Cat Meow1.wav",
+   "by": "steffcaffrey",
+   "page": "https://freesound.org/s/262312/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.62
+   ]
+  },
+  {
+   "id": "cat-meow-question",
+   "ar": "مواء متسائل",
+   "group": "home-cat",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-cat/cat-meow-question.wav",
+   "sec": 0.85,
+   "sha256": "d4190333a49afbc9b651ccf1be4cb7ff48dfb1f6252dc37bd0e214ce17920ced",
+   "title": "Cat trilling",
+   "by": "jsbarrett",
+   "page": "https://freesound.org/s/200336/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    3.4,
+    4.25
+   ]
+  },
+  {
+   "id": "cat-purr",
+   "ar": "خرخرة",
+   "group": "home-cat",
+   "kind": "loop",
+   "file": "assets/sfx/home-cat/cat-purr.wav",
+   "sec": 10.5,
+   "sha256": "97a5648f06687ad1f64c39ca7a1e975f661717e1b760dbe202038707c60c3a04",
+   "title": "MunroPurr.flac",
+   "by": "rossgk",
+   "page": "https://freesound.org/s/33561/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    12.5
+   ]
+  },
+  {
+   "id": "cat-lap-water",
+   "ar": "القطة تشرب",
+   "group": "home-cat",
+   "kind": "loop",
+   "file": "assets/sfx/home-cat/cat-lap-water.wav",
+   "sec": 5.0,
+   "sha256": "1306e77faeb1587513d52df08e171d86e7700fb1f758c31d0345f74a864c9b4c",
+   "title": "dogs drinking liquids.wav",
+   "by": "cognito perceptu",
+   "page": "https://freesound.org/s/323329/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    7.5
+   ],
+   "concern": "المسجَّل كلبان يشربان، والصوت قريب من شرب القطة."
+  },
+  {
+   "id": "cat-pounce",
+   "ar": "قفزة على الأوراق",
+   "group": "home-cat",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-cat/cat-pounce.wav",
+   "sec": 1.17,
+   "sha256": "09675131bd9f3fab19a0dd426a74bc03302754de4d2e737f0d02b421e6cc0213",
+   "title": "leafpilehit.wav",
+   "by": "j1987",
+   "page": "https://freesound.org/s/106130/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    1.17
+   ]
+  },
+  {
+   "id": "cat-eat",
+   "ar": "القطة تأكل",
+   "group": "home-cat",
+   "kind": "loop",
+   "file": "assets/sfx/home-cat/cat-eat.wav",
+   "sec": 3.6,
+   "sha256": "41303e86e36eb7705e8b84e92b32ee6c856bd883d106c4fb73a4a17c98d01007",
+   "title": "CatEatBiscuit.wav",
+   "by": "steffcaffrey",
+   "page": "https://freesound.org/s/415060/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    5.3
+   ],
+   "concern": "تأكّد بسمعك أن فيه قضمًا وحده."
+  },
+  {
+   "id": "cat-sneeze",
+   "ar": "القط تعطس",
+   "group": "home-cat",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-cat/cat-sneeze.wav",
+   "sec": 0.6,
+   "sha256": "0968be60a4140263492f3c2568f5469081c1a3e09259c342fd8ab4f389ad8cbd",
+   "title": "Cats sneezing.wav",
+   "by": "14FPanskaZummer_Jakub",
+   "page": "https://freesound.org/s/418158/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2.3,
+    2.9
+   ]
+  },
+  {
+   "id": "run-child-stone",
+   "ar": "ركض طفل على البلاط",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/run-child-stone.wav",
+   "sec": 3.0,
+   "sha256": "9740abb273e94b08d950b01bd2c09d7a54a8e2785d9062e8173164b2cb38f7de",
+   "title": "paving_02c_socks_run.wav",
+   "by": "sturmankin",
+   "page": "https://freesound.org/s/273101/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "walk-slippers",
+   "ar": "مشي بالخفّ",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/walk-slippers.wav",
+   "sec": 4.0,
+   "sha256": "18040497f1eb9f18fe0554b9ec56d0e7918615db63b6ad8e7e8bdb23dbafb265",
+   "title": "Footsteps on Hardwood.wav",
+   "by": "esperri",
+   "page": "https://freesound.org/s/119132/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "cloth-sit",
+   "ar": "جلوس وحركة ثياب",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/cloth-sit.wav",
+   "sec": 1.4,
+   "sha256": "8ef132f4e02bde59b5fc8066cafd4d4ef95840878a4d463a4996b61c8b6be306",
+   "title": "clothes into rucksack and zip up 001.WAV",
+   "by": "uwesoundboiz",
+   "page": "https://freesound.org/s/60380/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2.4,
+    3.8
+   ]
+  },
+  {
+   "id": "blanket",
+   "ar": "حركة البطانية",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/blanket.wav",
+   "sec": 2.6,
+   "sha256": "273cc7a91176315871e009294fd16160010655c7c874f062231b4c15b80b94da",
+   "title": "clothes into rucksack and zip up 002.WAV",
+   "by": "uwesoundboiz",
+   "page": "https://freesound.org/s/60381/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    3.6
+   ]
+  },
+  {
+   "id": "pencil-write",
+   "ar": "كتابة بالقلم",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/pencil-write.wav",
+   "sec": 3.1,
+   "sha256": "517688f334c3c266f5a7ed42335e365fd99f897400373c1d480c8bc3f44724fe",
+   "title": "writing.wav",
+   "by": "anagar",
+   "page": "https://freesound.org/s/267937/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    3.4
+   ]
+  },
+  {
+   "id": "blocks-stack",
+   "ar": "رصّ المكعّبات",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/blocks-stack.wav",
+   "sec": 0.48,
+   "sha256": "c0cdd2a3c92add3424f9749fb3ee52f8f74742440c4e43bae62a0de06c3ed249",
+   "title": "Tap on Wooden Table",
+   "by": "zembacraftworks",
+   "page": "https://freesound.org/s/427393/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.12,
+    0.6
+   ]
+  },
+  {
+   "id": "blocks-fall",
+   "ar": "سقوط برج المكعّبات",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/blocks-fall.wav",
+   "sec": 1.95,
+   "sha256": "a2cb0b7b5895447471bb64e05d24f2db55e5db210c7112cff9e15156734314e2",
+   "title": "Rummaging Through Wooden Toys v2 - tight micing.wav",
+   "by": "rodincoil",
+   "page": "https://freesound.org/s/271375/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    4.95,
+    6.9
+   ],
+   "concern": "ألعاب خشبية تتقلّب، وليس سقوط برج."
+  },
+  {
+   "id": "toy-step",
+   "ar": "خطوة الفيل اللعبة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/toy-step.wav",
+   "sec": 0.3,
+   "sha256": "c8448211623e73c4c3a7c780ca438091ec81db6e17932f62db1e75a529f67dba",
+   "title": "hit - wooden 06.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/406276/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "gulp-water",
+   "ar": "شرب الماء من الكأس",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/gulp-water.wav",
+   "sec": 1.75,
+   "sha256": "1491a3d1b61f27f95cb97bd83a9b0e1a6110a90f3f3aad844c881913590da512",
+   "title": "clean wet gulps.wav",
+   "by": "Wizage",
+   "page": "https://freesound.org/s/418853/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.85,
+    2.6
+   ],
+   "concern": "تأكّد بسمعك أن البلع غير منفّر."
+  },
+  {
+   "id": "pour-bowl",
+   "ar": "صبّ الماء في الصحن",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/pour-bowl.wav",
+   "sec": 4.3,
+   "sha256": "546915e08c783a9c81438eb74f88254b29eee580b161b91d89d6c618935c2e27",
+   "title": "pouring glass of water.wav",
+   "by": "simosco",
+   "page": "https://freesound.org/s/235555/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    4.5
+   ],
+   "concern": "ماء في كوب لا في صحن."
+  },
+  {
+   "id": "bowl-slide",
+   "ar": "تحريك الصحن على الطاولة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/bowl-slide.wav",
+   "sec": 0.5,
+   "sha256": "00dd5e994f52178b55d50443977285ac40a71f73aabb3da577584c38e27ddb9b",
+   "title": "casserole plate down x3.wav",
+   "by": "jeremjuru",
+   "page": "https://freesound.org/s/339675/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.8,
+    1.3
+   ],
+   "concern": "صحن يوضع، بلا انزلاق."
+  },
+  {
+   "id": "bush-rustle",
+   "ar": "حركة الشجيرات",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/bush-rustle.wav",
+   "sec": 2.5,
+   "sha256": "69e75a8fa0ce12961ea9fcf725505c53ffd82d6a78e24649fb1a5925f0da6f40",
+   "title": "Rustling leaves",
+   "by": "Kinoton",
+   "page": "https://freesound.org/s/347557/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    4.5
+   ],
+   "concern": "المصنّف الآلي سمع فيه ما يشبه الماء. استمع إليه قبل غيره."
+  },
+  {
+   "id": "gate-creak",
+   "ar": "صرير البوابة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/gate-creak.wav",
+   "sec": 2.7,
+   "sha256": "4a73f36d51f94201faebf4c157aef5d42c9f0375c19a40236030974031eb8793",
+   "title": "opening squeaky wooden door.wav",
+   "by": "CastIronCarousel",
+   "page": "https://freesound.org/s/216881/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    3
+   ],
+   "concern": "تأكّد بسمعك أن الصرير خفيف."
+  },
+  {
+   "id": "stick-tap",
+   "ar": "عصا الجدّ",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/stick-tap.wav",
+   "sec": 0.4,
+   "sha256": "bba18000869ea0093909d7a39865686f1607ad92df16ffc91634566aa030c458",
+   "title": "hit - wooden 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/406273/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.4
+   ]
+  },
+  {
+   "id": "branch-drag",
+   "ar": "جرّ الغصن",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/branch-drag.wav",
+   "sec": 3.1,
+   "sha256": "6f7201318a77e57fae19a857224c39c70155ec3fee1fd95cdc5446261ec344c1",
+   "title": "Leaves_Sarah Orio.wav",
+   "by": "sarah_orio",
+   "page": "https://freesound.org/s/250842/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.6,
+    3.7
+   ],
+   "concern": "أوراق وأعواد تتكسّر، وليس جرّ غصن حقيقيًا."
+  },
+  {
+   "id": "coin-single",
+   "ar": "رنّة نقد واحدة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/coin-single.wav",
+   "sec": 1.23,
+   "sha256": "48e8304c9636e78c1abeb02314e618850764b179fad3e03d806f4981d6380d01",
+   "title": "Coin Dropped Flat on Wooden Desk (Relatively Short Sound).mp3",
+   "by": "dominictreis",
+   "page": "https://freesound.org/s/334938/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.97,
+    2.2
+   ]
+  },
+  {
+   "id": "coin-box",
+   "ar": "نقد في صندوق الصدقة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/coin-box.wav",
+   "sec": 0.9,
+   "sha256": "6ff0b575a95607e7a8841b77d8e11a25ea04635f7a99a7fab44691c834f48d65",
+   "title": "coins from oak table into wooden box.wav",
+   "by": "jankisjes",
+   "page": "https://freesound.org/s/187143/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    1.9
+   ],
+   "concern": "استمع إليه قبل غيره."
+  },
+  {
+   "id": "fig-drop",
+   "ar": "سقوط حبّة تين وتدحرجها",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/fig-drop.wav",
+   "sec": 1.0,
+   "sha256": "3c4d35b74af9fb719b44ba94d132fa49bd733cd1507746aea0de054c5a0e1391",
+   "title": "Ball dropping on bench.wav",
+   "by": "casemundy",
+   "page": "https://freesound.org/s/330523/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "label-stick",
+   "ar": "لصق ورقة صغيرة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/label-stick.wav",
+   "sec": 0.95,
+   "sha256": "dffccd9b179875df223f2b8d5830a0b27ff0de10afaf9661948fe75664e8bd40",
+   "title": "masking tape_pull and tear_short.wav",
+   "by": "ekfink",
+   "page": "https://freesound.org/s/235501/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.6,
+    1.55
+   ]
+  },
+  {
+   "id": "cookie-bite",
+   "ar": "قضمة بسكويت",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/cookie-bite.wav",
+   "sec": 0.8,
+   "sha256": "d4c52aa92fc9282c033fb1863899d07ae5fd5360ebf82602afde179b2a6aa625",
+   "title": "Prawn Cracker Crunch.wav",
+   "by": "chewiesmissus",
+   "page": "https://freesound.org/s/244243/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.35,
+    1.15
+   ]
+  },
+  {
+   "id": "tea-pour",
+   "ar": "صبّ الشاي في الكأس",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/tea-pour.wav",
+   "sec": 4.0,
+   "sha256": "f1102967b22a922ce4c5ae7a8e103a559fa0537e32b499585c30a7386be35cf0",
+   "title": "Tea Pouring",
+   "by": "mdayalan",
+   "page": "https://freesound.org/s/240125/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    4.3
+   ]
+  },
+  {
+   "id": "glass-down",
+   "ar": "وضع كأس الشاي",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/glass-down.wav",
+   "sec": 0.55,
+   "sha256": "8a74208e3be933eefda8c198509c927733f607735523a93b164b11da6a06ef3b",
+   "title": "Cup set Down",
+   "by": "aldenroth2",
+   "page": "https://freesound.org/s/272022/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "id": "light-switch",
+   "ar": "انقطاع الضوء وعودته",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/light-switch.wav",
+   "sec": 0.25,
+   "sha256": "fad2db75d383d309500839ebaa9c3acf2664f3aa63faa1eadc3adf53110bf2fd",
+   "title": "Flashlight clicking.wav",
+   "by": "Marissrar",
+   "page": "https://freesound.org/s/366897/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.47,
+    0.72
+   ]
+  },
+  {
+   "id": "plate-fork",
+   "ar": "صحن وملعقة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/plate-fork.wav",
+   "sec": 1.15,
+   "sha256": "815fb266140ac4f8c0c596f5c4a55620722018350cf03a16e7dd76d844905ff4",
+   "title": "Spoons",
+   "by": "13GPanska_Kovanda_Milan",
+   "page": "https://freesound.org/s/376854/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.9,
+    2.05
+   ]
+  },
+  {
+   "id": "curtain",
+   "ar": "حركة الستارة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/curtain.wav",
+   "sec": 0.6,
+   "sha256": "6e7fe9c12cbfdce97f965a8217ffa3ec1b7496c8d0e248764f916171059bbc38",
+   "title": "Fabric Flap.wav",
+   "by": "akennedybrewer",
+   "page": "https://freesound.org/s/389170/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "cushion-throw",
+   "ar": "وسائد تتطاير",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/cushion-throw.wav",
+   "sec": 0.8,
+   "sha256": "6a833cb323f705d6998df0930d13127ac239389d2c5fa7133ff28bfc5e6ee795",
+   "title": "LowThump_01.wav",
+   "by": "Faulkin",
+   "page": "https://freesound.org/s/336494/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.8
+   ],
+   "concern": "أعطى المصنّف احتمال موسيقى ضعيفًا (0.15) لأن الوقع منخفض. تأكّد بسمعك."
+  },
+  {
+   "id": "pot-spoon",
+   "ar": "القدر والملعقة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/pot-spoon.wav",
+   "sec": 0.52,
+   "sha256": "385ee406da916548ae31dbe6bfcd74af4c0fd263bed9e0b1d26415d66b0e6c50",
+   "title": "Pan Hit 2.wav",
+   "by": "Kane53126",
+   "page": "https://freesound.org/s/257947/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.03,
+    0.55
+   ]
+  },
+  {
+   "id": "lid-pop",
+   "ar": "فتح البرطمان",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/lid-pop.wav",
+   "sec": 0.3,
+   "sha256": "95285d444d67e260e3d743a4b977feb322c943b6be73fca8c38228d30b52d1b5",
+   "title": "bottle lid",
+   "by": "supersnd",
+   "page": "https://freesound.org/s/350617/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "id": "box-carry",
+   "ar": "صناديق الجيران",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/box-carry.wav",
+   "sec": 0.95,
+   "sha256": "10d74305c2a92afe4c7fa8a4ebc44721d74cc88486a1ea2545e426ffe2ff0780",
+   "title": "CardboardBoxes_05.wav",
+   "by": "JoeNovice",
+   "page": "https://freesound.org/s/215476/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.7,
+    1.65
+   ]
+  },
+  {
+   "id": "puzzle-piece",
+   "ar": "قطعة الأحجية الأخيرة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/puzzle-piece.wav",
+   "sec": 0.23,
+   "sha256": "6f7e8c7a43d6153ffa5a23cada6bd1d91016efc5c30d267d87a1efbc6a04e360",
+   "title": "Click",
+   "by": "michorvath",
+   "page": "https://freesound.org/s/414763/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.14,
+    0.37
+   ]
+  },
+  {
+   "id": "toys-basket",
+   "ar": "الألعاب في السلّة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/toys-basket.wav",
+   "sec": 0.77,
+   "sha256": "1dfe97609bd1f15b39aa79a54af76bce6bc675de3f28eebaa3dbe252ddefe884",
+   "title": "lego 04.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398515/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.77
+   ]
+  },
+  {
+   "id": "tray-down",
+   "ar": "وضع الصينية",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/tray-down.wav",
+   "sec": 0.43,
+   "sha256": "0212fc8f237f8a8ad5602e4c9c9c3423450ac1a1d49c24e447eaf9a7041639d5",
+   "title": "casserole plate down x3.wav",
+   "by": "jeremjuru",
+   "page": "https://freesound.org/s/339675/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.82,
+    1.25
+   ]
+  },
+  {
+   "id": "bowl-break",
+   "ar": "صحن ينكسر",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/bowl-break.wav",
+   "sec": 0.71,
+   "sha256": "cc12faa6dcfc691460663c73ffacddf25b7b653ff2d34b846f04ac3833ee033f",
+   "title": "Breaking Glass #1.wav",
+   "by": "Agaxly",
+   "page": "https://freesound.org/s/233607/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.14,
+    0.85
+   ]
+  },
+  {
+   "id": "shards",
+   "ar": "قطع الصحن تُجمع",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/shards.wav",
+   "sec": 2.0,
+   "sha256": "2d084f5cb2170dbd292d64ad6c754a74c93300a89d32eeb21b55ce04f5e19340",
+   "title": "Teapot Lid Small 170428_1476.wav",
+   "by": "megashroom",
+   "page": "https://freesound.org/s/390342/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "tap-water",
+   "ar": "ماء الحنفية",
+   "group": "home-foley",
+   "kind": "loop",
+   "file": "assets/sfx/home-foley/tap-water.wav",
+   "sec": 6.0,
+   "sha256": "3805c6471dca9a29bad975384e1b440f281b34b61b7397acc4eab7444019c06d",
+   "title": "water - running tap water down the drain in the kitchen sink 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/406066/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    8.5
+   ]
+  },
+  {
+   "id": "kite-paper",
+   "ar": "طائرة ورقية",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/kite-paper.wav",
+   "sec": 3.5,
+   "sha256": "669992bfa5c0bfffac6ab57ecaad5832af1004bc8dba2dc0529cec8be5c1266d",
+   "title": "Paper Fluttering.wav",
+   "by": "bbrocer",
+   "page": "https://freesound.org/s/382654/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    13,
+    16.5
+   ],
+   "concern": "ورق يرفرف بلا ريح. ضع تحته صوت ريح."
+  },
+  {
+   "id": "tape-pull",
+   "ar": "شريط لاصق",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/tape-pull.wav",
+   "sec": 2.0,
+   "sha256": "2885b821644e95779ff4a57034c0acbe54cd11202fa19bb92a927932af27879e",
+   "title": "masking tape_pull and tear_long.wav",
+   "by": "ekfink",
+   "page": "https://freesound.org/s/235502/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    2.3
+   ]
+  },
+  {
+   "id": "wet-slipper",
+   "ar": "خفّ مبلول",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/wet-slipper.wav",
+   "sec": 0.55,
+   "sha256": "dece1280e348626c8ce8f3626ade92f92f83ac3ec8437066cab1a86f45786453",
+   "title": "wet_rubber_footsteps.wav",
+   "by": "j1987",
+   "page": "https://freesound.org/s/335760/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "id": "table-down",
+   "ar": "وضع الطاولة",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/table-down.wav",
+   "sec": 0.7,
+   "sha256": "dd908f065a4873a51c548aeea5a02f0c1c7d60c91f11bacc00a6fdb739b81029",
+   "title": "Closing closet door ",
+   "by": "sangtao",
+   "page": "https://freesound.org/s/189666/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.6,
+    1.3
+   ],
+   "concern": "باب خزانة يُغلق، قريب من وضع طاولة."
+  },
+  {
+   "id": "sweets-jar",
+   "ar": "برطمان الحلوى",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/sweets-jar.wav",
+   "sec": 1.0,
+   "sha256": "e82f095ea0676a02a78fa4827d0af5a2e42d6171d654b471ee88036c742763c0",
+   "title": "Rattling of Jar.wav",
+   "by": "morganpurkis",
+   "page": "https://freesound.org/s/371863/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.1,
+    1.1
+   ]
+  },
+  {
+   "id": "schoolbag-zip",
+   "ar": "الحقيبة المدرسية",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/schoolbag-zip.wav",
+   "sec": 0.75,
+   "sha256": "9ce5404050a324bf8a1b5b1c788cc83c449b5f0b8eeac1f6d701730b0eb60774",
+   "title": "Zipper, Small bag zip  fast.wav",
+   "by": "Alexbuk",
+   "page": "https://freesound.org/s/392062/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.3,
+    2.05
+   ]
+  },
+  {
+   "id": "tub-water",
+   "ar": "ماء الطشت",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/tub-water.wav",
+   "sec": 3.2,
+   "sha256": "6b08c57a2aa14b3bdb3dabf4f0c2075944a74d1368f98e6f99a6ddfebf8a0ebd",
+   "title": "tissue-in-bucket-01.aif",
+   "by": "toefur",
+   "page": "https://freesound.org/s/280243/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    4.2
+   ]
+  },
+  {
+   "id": "sofa-drag",
+   "ar": "الأريكة تُسحب",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/sofa-drag.wav",
+   "sec": 2.5,
+   "sha256": "fd74f8225519b9ab1e99c80f3aa1416c21d6519c09e02de7c16e4e0c7fecee59",
+   "title": "Wooden chair, slide scrape on wood floor.wav",
+   "by": "SpliceSound",
+   "page": "https://freesound.org/s/188204/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    6,
+    8.5
+   ],
+   "concern": "المسجَّل كرسي. اخفض طبقته ليبدو أثقل."
+  },
+  {
+   "id": "keys",
+   "ar": "مفاتيح",
+   "group": "home-foley",
+   "kind": "one-shot",
+   "file": "assets/sfx/home-foley/keys.wav",
+   "sec": 1.0,
+   "sha256": "f3fc86929f03d5e0e012919ce5224272f5ebfbe37b2e3536fd710cf49fcf8bf5",
+   "title": "Lifting a Keychain.wav",
+   "by": "Sheyvan",
+   "page": "https://freesound.org/s/369321/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.05,
+    1.05
+   ]
+  },
+  {
+   "id": "amb-valley",
+   "ar": "نسيم في الوادي",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/amb-valley.wav",
+   "sec": 17.5,
+   "sha256": "5796512dccb46520163a74d8bc47d7158a89585535444806c2c1a55afee54504",
+   "title": "Autumn leaves falling on forest floor, moderate wind (loopable)",
+   "by": "Mjeno",
+   "page": "https://freesound.org/s/405140/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    19.2
+   ]
+  },
+  {
+   "id": "amb-desert-wind",
+   "ar": "ريح الصحراء",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/amb-desert-wind.wav",
+   "sec": 17.8,
+   "sha256": "957ba2bfd8481a3417a3da89a4968409058619fbf76614b52f6a124d3615b7be",
+   "title": "Sound Of Strong Wind.mp3",
+   "by": "thearxx08",
+   "page": "https://freesound.org/s/344887/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    19.5
+   ]
+  },
+  {
+   "id": "wind-dark",
+   "ar": "ريح الليل على البستان",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/wind-dark.wav",
+   "sec": 9.3,
+   "sha256": "c7b7e247be7a72e5ff58d00113079e7ddf8e089cf20bfdfbea470a920b1549c8",
+   "title": "light wind blowing.WAV",
+   "by": "TaySwiftie13",
+   "page": "https://freesound.org/s/165345/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    11
+   ]
+  },
+  {
+   "id": "wind-gust",
+   "ar": "هبّة ريح",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/wind-gust.wav",
+   "sec": 3.5,
+   "sha256": "d017917a6783cd71a872d6800eeacdb6118f1491f3be1de3e900ee8d6b6974fc",
+   "title": "wind_mixdown.mp3",
+   "by": "gpugh",
+   "page": "https://freesound.org/s/368470/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    3.8
+   ]
+  },
+  {
+   "id": "rumble-ground",
+   "ar": "ارتجاف الأرض",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/rumble-ground.wav",
+   "sec": 8.5,
+   "sha256": "7e61440203a9aa56fc386293267fbe58cfbd21d050f1ec0d7e5e9202ebce3805",
+   "title": "thunder rumble 1.wav",
+   "by": "FenrirFangs",
+   "page": "https://freesound.org/s/234736/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    10
+   ]
+  },
+  {
+   "id": "pebbles-tremble",
+   "ar": "ارتجاف الحصى",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/pebbles-tremble.wav",
+   "sec": 3.2,
+   "sha256": "3beccf865565c93eb05fbf35c1092276b24b61de802fcb8f0196de7179f696f7",
+   "title": "Rocks in a bucket.wav",
+   "by": "Hortilux",
+   "page": "https://freesound.org/s/204110/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    3.4
+   ]
+  },
+  {
+   "id": "straw-blow",
+   "ar": "قشّ تحمله الريح",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/straw-blow.wav",
+   "sec": 3.5,
+   "sha256": "15fe9a3f3f7ff8f9b35796051f5d6a5f684ada0e23ea2755917f33ea6fd2024a",
+   "title": "wind in bushes edited.wav",
+   "by": "mricken1",
+   "page": "https://freesound.org/s/380941/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    7.1,
+    10.6
+   ]
+  },
+  {
+   "id": "cave-ambience",
+   "ar": "داخل الكهف",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/cave-ambience.wav",
+   "sec": 2.61,
+   "sha256": "43065237faf5e9148040d93394ca827387f9f4d71813bf100e87565e8b7ace56",
+   "title": "Dripping Water.wav",
+   "by": "spookymodem",
+   "page": "https://freesound.org/s/249806/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    3.68
+   ],
+   "concern": "قصير (2.6 ث). كرّره بفواصل غير منتظمة."
+  },
+  {
+   "id": "walk-sand",
+   "ar": "مشي على الرمل",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/walk-sand.wav",
+   "sec": 6.0,
+   "sha256": "609175e5be49420ec73a669c607bafcf4e8d06bc7de237c2eea94764eef57248",
+   "title": "Footsteps_6_Dirt_shoe.wav",
+   "by": "monte32",
+   "page": "https://freesound.org/s/353799/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    6.3
+   ]
+  },
+  {
+   "id": "walk-dirt",
+   "ar": "مشي على طريق ترابي",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/walk-dirt.wav",
+   "sec": 7.7,
+   "sha256": "019af48ecf1b16b9cda28e9da009f19782ff530d1990e286143c14b33d3a5430",
+   "title": "footsteps - gravel 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398778/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    8
+   ]
+  },
+  {
+   "id": "tiptoe",
+   "ar": "مشي على أطراف الأصابع",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/tiptoe.wav",
+   "sec": 4.5,
+   "sha256": "eaf798308954514686e153112701b1f866c2a500291699528a2797185d3f7d13",
+   "title": "footsteps over dry leaves .WAV",
+   "by": "jesusXXX",
+   "page": "https://freesound.org/s/259697/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    4.8
+   ]
+  },
+  {
+   "id": "ants-patter",
+   "ar": "دبيب النمل",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/ants-patter.wav",
+   "sec": 3.75,
+   "sha256": "607108c5cd1d9e1e46219dbaece6746ad8b58a2a9227ae8033c13a8a3c117c06",
+   "title": "jelly beans 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398886/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    4.4,
+    9.4
+   ],
+   "concern": "حبّات صغيرة تتدحرج. ضعه خافتًا جدًا."
+  },
+  {
+   "id": "pebble-click",
+   "ar": "حصاة صغيرة",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/pebble-click.wav",
+   "sec": 0.35,
+   "sha256": "406077b34efaf2a7c54f64cd70f52b08cf6bdb110c6161116a8caeb5c45b72b0",
+   "title": "Plastic pen ticking on a rock.WAV",
+   "by": "Tumbleweed3288",
+   "page": "https://freesound.org/s/381636/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    17.45,
+    17.8
+   ]
+  },
+  {
+   "id": "stone-place",
+   "ar": "حجر فوق حجر",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/stone-place.wav",
+   "sec": 1.35,
+   "sha256": "97a2df830b83cfaff7b857b2dcf8cb4783b4b779a6fb419659708fee58ae5c5e",
+   "title": "Stone dropping to ground_northern87",
+   "by": "northern87",
+   "page": "https://freesound.org/s/369981/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    9.85,
+    11.2
+   ],
+   "concern": "أعطى المصنّف احتمال موسيقى ضعيفًا (0.18). الأرجح أنه رنين الحجر، فتأكّد بسمعك."
+  },
+  {
+   "id": "run-sand",
+   "ar": "سعي على الرمل",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/run-sand.wav",
+   "sec": 4.0,
+   "sha256": "ff65d59dac9eac2c461305e69bd882e04ec88e138eebf55c079e9f733130515c",
+   "title": "soil_14c_lightshoes_run.wav",
+   "by": "sturmankin",
+   "page": "https://freesound.org/s/278926/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "fire-far",
+   "ar": "نار بعيدة",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/fire-far.wav",
+   "sec": 19.5,
+   "sha256": "28367173a4d605ab9055c4f58b57c2fdf5d7bd5de37055de6d021f91f7b80564",
+   "title": "Campfire 2_01.aif",
+   "by": "bobv2",
+   "page": "https://freesound.org/s/400900/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    22
+   ]
+  },
+  {
+   "id": "oven-fire",
+   "ar": "نار الفرن",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/oven-fire.wav",
+   "sec": 18.5,
+   "sha256": "070ac220d9a7834ce35780a1ba62dc470148d6b68719d4103d9bde90b33d18ea",
+   "title": "Fireplace.wav",
+   "by": "jovanovich",
+   "page": "https://freesound.org/s/394754/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    22
+   ]
+  },
+  {
+   "id": "palm-wind",
+   "ar": "ريح في سعف النخل",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/palm-wind.wav",
+   "sec": 12.0,
+   "sha256": "cbafe17cb026d63517d3dca8f9f1bd0364cf91db47c5779c6259ed40fc03dff3",
+   "title": "F8_wind leaves.mp3",
+   "by": "Iamgiorgio",
+   "page": "https://freesound.org/s/371719/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    13.8
+   ]
+  },
+  {
+   "id": "rock-shift",
+   "ar": "الصخرة تتحرّك",
+   "group": "story-air-earth",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-air-earth/rock-shift.wav",
+   "sec": 1.75,
+   "sha256": "0e31652b85ef0817f9b0aeb6d32b6228958deeadcc088189e3ab908d41dfbd8f",
+   "title": "RockScrape03.wav",
+   "by": "nickyg11p",
+   "page": "https://freesound.org/s/390858/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    1.75
+   ]
+  },
+  {
+   "id": "grass-wind",
+   "ar": "ريح في العشب",
+   "group": "story-air-earth",
+   "kind": "loop",
+   "file": "assets/sfx/story-air-earth/grass-wind.wav",
+   "sec": 6.8,
+   "sha256": "a9dc8883c2fa4af945311020f95879f6d099198b063108a296dbced014b84773",
+   "title": "WIND CROSSING REEDS - 2",
+   "by": "SamuelGremaud",
+   "page": "https://freesound.org/s/411846/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.8,
+    10.1
+   ]
+  },
+  {
+   "id": "well-echo",
+   "ar": "صدى البئر",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/well-echo.wav",
+   "sec": 11.6,
+   "sha256": "c669a59fd6ac41fbb84a5c8750e2accc67e2b77a4f5fd73a7f42ad54bb248873",
+   "title": "Water drops_northern87",
+   "by": "northern87",
+   "page": "https://freesound.org/s/369989/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    13.3
+   ],
+   "concern": "أضف إليه صدى البئر."
+  },
+  {
+   "id": "well-splash",
+   "ar": "ماء داخل البئر",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/well-splash.wav",
+   "sec": 1.2,
+   "sha256": "a659c0687863c067045e016d4badfe90e6e91e229fd4d6cf93e9bf805b1ee1b7",
+   "title": "Splash",
+   "by": "swordofkings128",
+   "page": "https://freesound.org/s/398032/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.05,
+    1.25
+   ]
+  },
+  {
+   "id": "water-fill",
+   "ar": "ملء الخفّ بالماء",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/water-fill.wav",
+   "sec": 3.0,
+   "sha256": "c47c9c853a5c56ba1061e507fdf3982eb5aa47ac70a8790f14feb61a8689d7e8",
+   "title": "water_bottle_fill.wav",
+   "by": "j1987",
+   "page": "https://freesound.org/s/335755/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.7,
+    3.7
+   ]
+  },
+  {
+   "id": "rain-heavy",
+   "ar": "مطر غزير",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/rain-heavy.wav",
+   "sec": 12.9,
+   "sha256": "79c36898652cc50b7c4620d60dabc1984037c72bf88c64e8c89f3778e70ed96d",
+   "title": "Heavy rain",
+   "by": "macdaddyno1",
+   "page": "https://freesound.org/s/320063/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    14.7
+   ]
+  },
+  {
+   "id": "thunder-far",
+   "ar": "رعد بعيد",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/thunder-far.wav",
+   "sec": 9.0,
+   "sha256": "7a03e8cf131d01cf80894c880ff029dc72a9e455dcabfe76d7721d8baca93b1a",
+   "title": "Distant Thunder Clap_Gentle.wav",
+   "by": "mikala_oidua",
+   "page": "https://freesound.org/s/347562/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.9,
+    9.9
+   ]
+  },
+  {
+   "id": "spring-burst",
+   "ar": "تفجّر العيون",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/spring-burst.wav",
+   "sec": 3.0,
+   "sha256": "3f8266d5831b3861dce4a15d9e85a82a696b8f72d90d3cd88ab382257a277741",
+   "title": "Water splash, emptying a bucket 6",
+   "by": "wormer2",
+   "page": "https://freesound.org/s/417752/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    3.2
+   ]
+  },
+  {
+   "id": "waves-big",
+   "ar": "أمواج كبيرة",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/waves-big.wav",
+   "sec": 17.9,
+   "sha256": "f13002bd7f8f123edffb0c788b40fe8effdde3fde369b0ffa5ec4f5a8d2853f1",
+   "title": "Ocean waves Kauai .wav",
+   "by": "tec studios",
+   "page": "https://freesound.org/s/222638/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    19.6
+   ]
+  },
+  {
+   "id": "sea-night",
+   "ar": "بحر الليل",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/sea-night.wav",
+   "sec": 21.4,
+   "sha256": "1573290c73cb2318f331627056c64e8123da49c6781a9b362021ed4897afeba2",
+   "title": "060516 lake biwa.mp3",
+   "by": "pflanigan",
+   "page": "https://freesound.org/s/390287/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    23.2
+   ]
+  },
+  {
+   "id": "underwater",
+   "ar": "تحت الماء",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/underwater.wav",
+   "sec": 14.0,
+   "sha256": "1635207fba6b11863db2aee2db7eb23cc02549a073904cb217430d0efc62cae4",
+   "title": "sink_washbasin_faucet_hydrophone04.wav",
+   "by": "SwampCommand",
+   "page": "https://freesound.org/s/190916/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.5,
+    17
+   ],
+   "concern": "سُجّل في حوض مغسلة، فاكتم حدّته ليشبه البحر."
+  },
+  {
+   "id": "bubbles",
+   "ar": "فقاعات",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/bubbles.wav",
+   "sec": 4.2,
+   "sha256": "c09e60ed93cd6af3c8794fc84647a2cf3c2c8550875ade14c93e72fb5f8d9a71",
+   "title": "bubbles 3 plastic cup.wav",
+   "by": "cognito perceptu",
+   "page": "https://freesound.org/s/139767/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    4.5
+   ]
+  },
+  {
+   "id": "shore-gentle",
+   "ar": "شاطئ هادئ عند الفجر",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/shore-gentle.wav",
+   "sec": 22.0,
+   "sha256": "965f9112c5c7c962f613612d27cd34291660a6019d545ce1968932490a9eab4d",
+   "title": "Cley_beach_waves_160124_0096S12.wav",
+   "by": "norfolksoundman9",
+   "page": "https://freesound.org/s/333923/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    23.8
+   ]
+  },
+  {
+   "id": "water-drain",
+   "ar": "انحسار الماء",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/water-drain.wav",
+   "sec": 5.5,
+   "sha256": "89ccbeb3577329c7bc4c22dba82e37df163a77013de02646bfe2ad0426fd01ec",
+   "title": "drainwater1.wav",
+   "by": "AGC66",
+   "page": "https://freesound.org/s/395245/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    7.5
+   ]
+  },
+  {
+   "id": "spring-bubble",
+   "ar": "نبع زمزم",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/spring-bubble.wav",
+   "sec": 12.5,
+   "sha256": "d6dc553327b432f7355d3e46d82ce217f900fba12aeb0a5a63127bd286e53696",
+   "title": "Bubble, murmur of small stream in Sweden, Spring (01)",
+   "by": "dankri2",
+   "page": "https://freesound.org/s/394304/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    15
+   ]
+  },
+  {
+   "id": "stream",
+   "ar": "جدول ماء",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/stream.wav",
+   "sec": 15.2,
+   "sha256": "ec4dc1309d30bbe3876d819e7f1c7777f1a6ac5cbee1b6bbf1f42584409d58c9",
+   "title": "Tiny trickling forest creek (loopable)",
+   "by": "Mjeno",
+   "page": "https://freesound.org/s/405138/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    16.7
+   ]
+  },
+  {
+   "id": "rain-leaves",
+   "ar": "مطر على الشجر",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/rain-leaves.wav",
+   "sec": 23.5,
+   "sha256": "30882bd7b1938b5d01bf636baf97ee1b833b6ebbc1b9f21fca18ca0da69c57f2",
+   "title": "Rain in Discovery Park Seattle WA USA Nov 2015.ogg",
+   "by": "davenatale",
+   "page": "https://freesound.org/s/328995/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    26
+   ]
+  },
+  {
+   "id": "drop-single",
+   "ar": "قطرة واحدة",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/drop-single.wav",
+   "sec": 0.75,
+   "sha256": "da1460d61bc925b83fe1960603588d70970f4e442f1aee1dc6602cfdbd35ad1e",
+   "title": "Water splash & drops 3",
+   "by": "giddster",
+   "page": "https://freesound.org/s/387949/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    9.85,
+    10.6
+   ]
+  },
+  {
+   "id": "milk-pour",
+   "ar": "حليب يملأ الصحن",
+   "group": "story-water",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-water/milk-pour.wav",
+   "sec": 1.2,
+   "sha256": "fbbfdf6043df35734a3ecbccc60092c3d3c2c74f31e3de993d82b9e2d746a566",
+   "title": "Liquid Fill Glass",
+   "by": "junkfood2121",
+   "page": "https://freesound.org/s/206016/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    1.4
+   ]
+  },
+  {
+   "id": "river-reeds",
+   "ar": "النهر والقصب",
+   "group": "story-water",
+   "kind": "loop",
+   "file": "assets/sfx/story-water/river-reeds.wav",
+   "sec": 20.5,
+   "sha256": "4341ef1ef5aa7ab292b6431d4da91786eeb947e44d49a8aa2114378ce9d29f89",
+   "title": "060516 lake biwa.mp3",
+   "by": "pflanigan",
+   "page": "https://freesound.org/s/390287/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    23
+   ],
+   "concern": "ماء بحيرة، لا قصب فيه."
+  },
+  {
+   "id": "dog-pant",
+   "ar": "كلب يلهث",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/dog-pant.wav",
+   "sec": 4.28,
+   "sha256": "00936d6b8449cc1553788def5102ed7ca5dada1a89f6e769e37e8724b10aea46",
+   "title": "Jadeo perro.wav",
+   "by": "Camilo_Vargas13",
+   "page": "https://freesound.org/s/429805/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.4,
+    6.1
+   ],
+   "concern": "تأكّد بسمعك أن اللهاث لا يشبه الأنين."
+  },
+  {
+   "id": "my-sound",
+   "ar": "كلب يشرب",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/my-sound.wav",
+   "sec": 5.5,
+   "sha256": "bb2db7d9f45d6cbcbec13dbe7fa7437b2fc5d18209fcc4c2821089542e1c5f11",
+   "title": "dogs drinking liquids.wav",
+   "by": "cognito perceptu",
+   "page": "https://freesound.org/s/323329/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    9
+   ]
+  },
+  {
+   "id": "dog-bark-soft",
+   "ar": "نبحة ودودة",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/dog-bark-soft.wav",
+   "sec": 0.6,
+   "sha256": "e8b39dc55184baa9822c54d0ba6f0cc8a044e195c7fabc895f1014c03b0b0eed",
+   "title": "Dog Shih Tzu Bark Single 06.wav",
+   "by": "Glitchedtones",
+   "page": "https://freesound.org/s/372527/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    0.8
+   ],
+   "concern": "تأكّد بسمعك أن النباح لطيف بلا زمجرة."
+  },
+  {
+   "id": "flock-wings",
+   "ar": "أجنحة سرب يطير",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/flock-wings.wav",
+   "sec": 2.45,
+   "sha256": "9ef6d81938475ac5fb030a1a3a2a08bf72f3ca341452795571853e86f6b8aaeb",
+   "title": "Birds_flapping 3.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/164475/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.85,
+    3.3
+   ]
+  },
+  {
+   "id": "flock-sky",
+   "ar": "سرب في السماء",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/flock-sky.wav",
+   "sec": 18.5,
+   "sha256": "7925bc97566174900fa71265db90b7f18454c415d272d692ab8b752081645936",
+   "title": "starlings2.wav",
+   "by": "keweldog",
+   "page": "https://freesound.org/s/223125/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    3,
+    23
+   ]
+  },
+  {
+   "id": "wing-single",
+   "ar": "خفقة جناح طائر واحد",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/wing-single.wav",
+   "sec": 1.05,
+   "sha256": "8f0b66ea5187acfcb3812da0f97c256d059db47af04a478b23d1b4c2dde139d2",
+   "title": "Bird Flap B 04.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/330963/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.55,
+    1.6
+   ]
+  },
+  {
+   "id": "birds-gather",
+   "ar": "تجمّع الطيور",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/birds-gather.wav",
+   "sec": 12.5,
+   "sha256": "caf9799bfd3dc40bf55933c5acec6d24ccfdcc09981def83369a03a787cc2513",
+   "title": "Bird flock in a tree",
+   "by": "jsbarrett",
+   "page": "https://freesound.org/s/200332/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    14.2
+   ]
+  },
+  {
+   "id": "elephant-steps",
+   "ar": "خطوات الفيل",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/elephant-steps.wav",
+   "sec": 0.9,
+   "sha256": "e4925854bbb3f69a107c62d1421f704f8499494798e165e288c66e8b4a96de1a",
+   "title": "Body fall_02.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/346694/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.4,
+    1.3
+   ],
+   "concern": "وقع ثقيل مصنوع. اخفض طبقته للفيل."
+  },
+  {
+   "id": "horses-far",
+   "ar": "خيل بعيدة",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/horses-far.wav",
+   "sec": 7.0,
+   "sha256": "cdc0f3a5895a255f707281a4887207a72ab21e3d78c9d428d1e0483ea1038ec9",
+   "title": "sfx-horse-steps-1.wav",
+   "by": "davilca",
+   "page": "https://freesound.org/s/159498/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    8.8
+   ],
+   "concern": "سُجّل من قريب، فاخفض مستواه ليبدو بعيدًا."
+  },
+  {
+   "id": "sheep",
+   "ar": "غنم",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/sheep.wav",
+   "sec": 1.35,
+   "sha256": "c387498a53d65070e75bb0cca7554a0cd4aeb191ff66d1b3feabb191f5ece656",
+   "title": "Sheeplings.wav",
+   "by": "edsward",
+   "page": "https://freesound.org/s/380042/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    1.65
+   ]
+  },
+  {
+   "id": "cow",
+   "ar": "بقرة",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/cow.wav",
+   "sec": 1.65,
+   "sha256": "185c1fa5a9eeb04ccf20ca4c78a18ca6381598c7ab905cad18ccbf75cb590a8a",
+   "title": "Cow Scream",
+   "by": "gibarroule",
+   "page": "https://freesound.org/s/365134/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    18.45,
+    20.1
+   ],
+   "concern": "المصنّف الآلي يربط خوار البقر بالجرس. لا يظهر رنين في الصورة الطيفية، فتأكّد بسمعك."
+  },
+  {
+   "id": "hooves-wood",
+   "ar": "حوافر على الخشب",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/hooves-wood.wav",
+   "sec": 5.4,
+   "sha256": "c4031c8dcb559567d63b0af064faa22ca49ee7f4aafc8bc29efbf69761ba9f4e",
+   "title": "goats getting down wooden platform.wav",
+   "by": "Denis Chapon",
+   "page": "https://freesound.org/s/191812/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    5,
+    10.4
+   ]
+  },
+  {
+   "id": "rooster",
+   "ar": "ديك الفجر",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/rooster.wav",
+   "sec": 2.35,
+   "sha256": "4a88964205050fcf3e9f1ecefb61458a6ced3fbcf2bce53ecf454e5acd1c7f21",
+   "title": "Rooster crow",
+   "by": "jsbarrett",
+   "page": "https://freesound.org/s/200339/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.3,
+    3.65
+   ]
+  },
+  {
+   "id": "crickets-night",
+   "ar": "صراصير الليل في البستان",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/crickets-night.wav",
+   "sec": 12.4,
+   "sha256": "f3555f8c22e032cf2360c9faaf48ce54292aeec79f2d439e9e1ee5d8c4830d07",
+   "title": "Bugs at night Kauai.wav",
+   "by": "tec studios",
+   "page": "https://freesound.org/s/222640/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    14.2
+   ]
+  },
+  {
+   "id": "bee-single",
+   "ar": "نحلة تطير",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/bee-single.wav",
+   "sec": 2.62,
+   "sha256": "f5e8bfcd453da7eba85ac99df2c042d4b8d5e96dc1c97fc3cf560ddf5a66530f",
+   "title": "buzzing bee 2 flyby.wav",
+   "by": "cognito perceptu",
+   "page": "https://freesound.org/s/117145/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    3.5
+   ]
+  },
+  {
+   "id": "bee-hive",
+   "ar": "داخل الخليّة",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/bee-hive.wav",
+   "sec": 21.5,
+   "sha256": "5b95b99a294b95a214f8570b342c968d90f40276933987a4ed7fc905e67e4554",
+   "title": "More Buzzing.aiff",
+   "by": "simongray",
+   "page": "https://freesound.org/s/372595/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    24
+   ]
+  },
+  {
+   "id": "bird-single",
+   "ar": "طائر واحد في السماء",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/bird-single.wav",
+   "sec": 2.0,
+   "sha256": "cfb4c5c4e1b6b20052fda6684486ae3e01849b6554010c8950916f2e899e311a",
+   "title": "Birdsong single isolated.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/164483/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2.1,
+    4.1
+   ]
+  },
+  {
+   "id": "goat",
+   "ar": "ماعز",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/goat.wav",
+   "sec": 1.15,
+   "sha256": "e2bb4c9a861512f11e96e46ff9b2fb98dbc0c97a45d93430e28ef18f045c3cf1",
+   "title": "Baby goat bleating",
+   "by": "jsbarrett",
+   "page": "https://freesound.org/s/200333/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.2,
+    2.35
+   ],
+   "concern": "صاحب التسجيل ذكر أن الجدي كان متعبًا، فقد يبدو الصوت حزينًا."
+  },
+  {
+   "id": "chew",
+   "ar": "مضغ الماعز والبقر",
+   "group": "story-animals",
+   "kind": "loop",
+   "file": "assets/sfx/story-animals/chew.wav",
+   "sec": 6.5,
+   "sha256": "9da5f41c2af1d43b9b9a56166e704c3c7683d8a4cc240350b94578b7c39c4ddd",
+   "title": "Horse Eating",
+   "by": "gibarroule",
+   "page": "https://freesound.org/s/365138/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    5,
+    13
+   ]
+  },
+  {
+   "id": "gull-far",
+   "ar": "نوارس بعيدة",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/gull-far.wav",
+   "sec": 4.0,
+   "sha256": "bc0f859832868d5610ba6368e22ac1b9b17fc76073e7240c859c5627b977a6ed",
+   "title": "Tall Grass and Seagulls",
+   "by": "jemtman",
+   "page": "https://freesound.org/s/192766/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    11.8,
+    15.8
+   ]
+  },
+  {
+   "id": "slither",
+   "ar": "انزلاق على الرمل",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/slither.wav",
+   "sec": 1.1,
+   "sha256": "0be53d14bf5686c5f4665c493b5e06dafb8d1112cd49bce9780c5d2d309383db",
+   "title": "leafpilehit.wav",
+   "by": "j1987",
+   "page": "https://freesound.org/s/106130/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    1.1
+   ],
+   "concern": "حفيف أوراق. تأكّد بسمعك أنه لا يشبه فحيح الأفعى."
+  },
+  {
+   "id": "lamb",
+   "ar": "حَمَل صغير ينادي",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/lamb.wav",
+   "sec": 1.53,
+   "sha256": "9808cdb26a0b26b0f816f89ba7b011cb19ccb5e47d110bc6c7cbdee84e920520",
+   "title": "Lamb and Mother",
+   "by": "swiftoid",
+   "page": "https://freesound.org/s/182509/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.22,
+    2.75
+   ]
+  },
+  {
+   "id": "dove",
+   "ar": "هديل حمامة",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/dove.wav",
+   "sec": 4.15,
+   "sha256": "a96d22b4f514600248d601a46363be5a13d58884be54505ca5aa9a3add033eb3",
+   "title": "pigeon.wav",
+   "by": "squashy555",
+   "page": "https://freesound.org/s/319512/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.55,
+    4.7
+   ]
+  },
+  {
+   "id": "hoopoe",
+   "ar": "نداء الهدهد",
+   "group": "story-animals",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-animals/hoopoe.wav",
+   "sec": 1.1,
+   "sha256": "661e30674d419071acd9d95b3c2a5ab939de1ba78579a88d06f67325b51ccaec",
+   "title": "Hoopoe (Upupa epops), Córdoba",
+   "by": "bitsandbugs",
+   "page": "https://www.inaturalist.org/observations/271997570",
+   "licence": "CC0 1.0",
+   "evidence": "iNaturalist sound 1386962: license_code \"cc0\", \"no rights reserved\"",
+   "source": "iNaturalist",
+   "cut": [
+    2.02,
+    3.12
+   ]
+  },
+  {
+   "id": "banner-flap",
+   "ar": "رايات ترفرف",
+   "group": "story-objects",
+   "kind": "loop",
+   "file": "assets/sfx/story-objects/banner-flap.wav",
+   "sec": 7.2,
+   "sha256": "7c1c7f1a105af67079b890459ba1e52b998e88913fca6c724947cb14511b8fff",
+   "title": "flapping cloth.wav",
+   "by": "memuse",
+   "page": "https://freesound.org/s/280205/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.5,
+    9.2
+   ]
+  },
+  {
+   "id": "letter-paper",
+   "ar": "رسالة تُطوى",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/letter-paper.wav",
+   "sec": 1.65,
+   "sha256": "3dff1a25d77c19e3fde1753b74767e474811c6041fedd4f1278b802ea2b3aaf6",
+   "title": "Index Card Flips (handle business paper mvmt) 02.wav",
+   "by": "cmorris035",
+   "page": "https://freesound.org/s/319154/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.35,
+    2
+   ],
+   "concern": "بطاقات ورق، لا طيّ رسالة."
+  },
+  {
+   "id": "hammer-wood",
+   "ar": "مطرقة على الخشب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/hammer-wood.wav",
+   "sec": 5.3,
+   "sha256": "9dd43301d90a2eca3f23c955023528df141588e668ce53beb8fb04289d5555dd",
+   "title": "Hammering on Wood_1-2.aif",
+   "by": "lucaslara",
+   "page": "https://freesound.org/s/154465/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    5.3
+   ]
+  },
+  {
+   "id": "saw-wood",
+   "ar": "نشر الخشب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/saw-wood.wav",
+   "sec": 5.7,
+   "sha256": "bca617988502388c70fcc5cd86261a9b1773d45abe953bebb95803d82e2eee4c",
+   "title": "Sawing Wood.wav",
+   "by": "PapercutterJohn",
+   "page": "https://freesound.org/s/320734/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    6
+   ]
+  },
+  {
+   "id": "plank-drop",
+   "ar": "وضع لوح خشب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/plank-drop.wav",
+   "sec": 0.7,
+   "sha256": "a5f2bf73e2f482bf55c8005ac099acadf5da82a9161010b625dca44cf0e59a65",
+   "title": "Clatter wood_03.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/349264/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.3,
+    1
+   ]
+  },
+  {
+   "id": "ship-creak",
+   "ar": "صرير السفينة",
+   "group": "story-objects",
+   "kind": "loop",
+   "file": "assets/sfx/story-objects/ship-creak.wav",
+   "sec": 10.5,
+   "sha256": "3541b1b505d3e14570894cff5f8572bc3b401332629df2834567201e9723a789",
+   "title": "creaky_Stairs.wav",
+   "by": "vacuumfan7072",
+   "page": "https://freesound.org/s/265754/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    13
+   ],
+   "concern": "المسجَّل صرير درج خشبي. أضعف الاختيارات، فاستمع إليه قبل غيره."
+  },
+  {
+   "id": "jar-lid",
+   "ar": "رفع غطاء الجرّة",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/jar-lid.wav",
+   "sec": 1.55,
+   "sha256": "31305720333cc479a68d1b9cf6be544c0eb29278b3be8e6791aaa713a97f940e",
+   "title": "RockScrape03.wav",
+   "by": "nickyg11p",
+   "page": "https://freesound.org/s/390858/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.2,
+    1.75
+   ],
+   "concern": "حجر على رخام، يصلح لغطاء جرّة."
+  },
+  {
+   "id": "jar-down",
+   "ar": "وضع الجرّة على الأرض",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/jar-down.wav",
+   "sec": 0.68,
+   "sha256": "4deb04bb5ea4e4b450a37d3e4ddf65ac8374ddbeb5abf4069e26cd34678a216a",
+   "title": "Body fall_04.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/346692/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.42,
+    1.1
+   ]
+  },
+  {
+   "id": "gold-pour",
+   "ar": "ذهب كثير",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/gold-pour.wav",
+   "sec": 3.0,
+   "sha256": "2b0109f439ecf80369749d42da3ab83af42ee74d82c9f2e5fe2d0d03e8428911",
+   "title": "Coins Being Poured",
+   "by": "FractalStudios",
+   "page": "https://freesound.org/s/363089/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.1,
+    4.1
+   ]
+  },
+  {
+   "id": "door-knock",
+   "ar": "طرق الباب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/door-knock.wav",
+   "sec": 1.8,
+   "sha256": "c00c47ccec3b2d5b3e1faa1333561642ab83510be9ee6baf928c07049ac44ea3",
+   "title": "Knocking on a wooden door",
+   "by": "Ph4n10m",
+   "page": "https://freesound.org/s/420735/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.35,
+    2.15
+   ]
+  },
+  {
+   "id": "door-wood-open",
+   "ar": "فتح باب خشبي",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/door-wood-open.wav",
+   "sec": 3.0,
+   "sha256": "245f22e73b6206c46943f6ffeaa68a58c2d6359406a85ca7a02f82b44a86a45a",
+   "title": "Door Open Close Heavy Wooden Medium Creak Seal Theatre",
+   "by": "LampEight",
+   "page": "https://freesound.org/s/402464/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.6,
+    3.6
+   ],
+   "concern": "تأكّد بسمعك أن فيه فتح الباب وحده."
+  },
+  {
+   "id": "basket-drop",
+   "ar": "سقوط السلال",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/basket-drop.wav",
+   "sec": 0.65,
+   "sha256": "adae3f795188a9896cec56b421246f8fed5e110380cad0f837539008a0312495",
+   "title": "Clatter wood_04.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/349263/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.35,
+    1
+   ],
+   "concern": "خشب يقع، لا سلّة قشّ."
+  },
+  {
+   "id": "leaves-grow",
+   "ar": "نبات ينمو",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/leaves-grow.wav",
+   "sec": 4.5,
+   "sha256": "ebd8465f699308667628820aa50b3e90050132bab251a04693f0095b199f5fe8",
+   "title": "Rustling leaves",
+   "by": "Kinoton",
+   "page": "https://freesound.org/s/347557/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    2,
+    6.5
+   ]
+  },
+  {
+   "id": "thorn-lift",
+   "ar": "رفع غصن الشوك",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/thorn-lift.wav",
+   "sec": 2.15,
+   "sha256": "0645409413c82757b4528632cf83027460c0bb9e8cfb12be1ecdd0e28006f3dc",
+   "title": "few small branches snapping, close up, high frequency,H6.wav",
+   "by": "Bini_trns",
+   "page": "https://freesound.org/s/354103/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.4,
+    2.55
+   ]
+  },
+  {
+   "id": "hands-dust",
+   "ar": "نفض اليدين",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/hands-dust.wav",
+   "sec": 1.05,
+   "sha256": "c1428eb670bc17fffa7304fd985429ccb31dd4cafcb4fd6d811e5c9d6ea43331",
+   "title": "Rubbing Hands Together.wav",
+   "by": "bbrocer",
+   "page": "https://freesound.org/s/382658/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.35,
+    1.4
+   ]
+  },
+  {
+   "id": "door-heavy",
+   "ar": "باب كبير ثقيل",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/door-heavy.wav",
+   "sec": 2.5,
+   "sha256": "ab2633ece81828128f25c7931d4945b336809bc46885e44781efd568963384dd",
+   "title": "Wooden Door, Open, Soft Close, Hard Close",
+   "by": "Kinoton",
+   "page": "https://freesound.org/s/352439/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    2.5
+   ]
+  },
+  {
+   "id": "leather-soft",
+   "ar": "جلد وغمد",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/leather-soft.wav",
+   "sec": 1.6,
+   "sha256": "4a3259b0416695b2813047191279d829a68cbc61dcbfc06a9c0094276610b052",
+   "title": "clothes into rucksack and zip up 002.WAV",
+   "by": "uwesoundboiz",
+   "page": "https://freesound.org/s/60381/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1,
+    2.6
+   ],
+   "concern": "قماش أقرب منه إلى جلد."
+  },
+  {
+   "id": "pot-simmer",
+   "ar": "قدر على النار",
+   "group": "story-objects",
+   "kind": "loop",
+   "file": "assets/sfx/story-objects/pot-simmer.wav",
+   "sec": 13.0,
+   "sha256": "30996a99b5d229bf26b704057c19ec00b7c88baecccd7b5bb40668ecf0bb3056",
+   "title": "Boiling Water, Bubble, Saucepan",
+   "by": "Kinoton",
+   "page": "https://freesound.org/s/353111/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.5,
+    16
+   ]
+  },
+  {
+   "id": "grain-pour",
+   "ar": "القمح يملأ الأكياس",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/grain-pour.wav",
+   "sec": 5.2,
+   "sha256": "d03fe2fba0bc8917633b11e5cbdbdbf1f22072f005ea040b8b240bfe1cf87856",
+   "title": "jelly beans 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398886/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    4.3,
+    9.5
+   ]
+  },
+  {
+   "id": "grain-few",
+   "ar": "حبّات تتدحرج",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/grain-few.wav",
+   "sec": 1.8,
+   "sha256": "a5277b6601e8ca03da267759989e01d90a9660ef0400ad7f0498d16b562aa17c",
+   "title": "jelly beans 01.wav",
+   "by": "Anthousai",
+   "page": "https://freesound.org/s/398886/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    19.8,
+    21.6
+   ]
+  },
+  {
+   "id": "sack-down",
+   "ar": "كيس ثقيل",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/sack-down.wav",
+   "sec": 0.6,
+   "sha256": "a458d7e4656b6e8665fd2f3833d033cd435ca30ed46f47d96c5f28f14412726c",
+   "title": "Body fall_03.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/346693/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.7,
+    1.3
+   ]
+  },
+  {
+   "id": "cup-metal",
+   "ar": "كأس الملك",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/cup-metal.wav",
+   "sec": 0.35,
+   "sha256": "c45b12eaea45d502dd4ce8c90c30692818f3f9fbce6c4f9bf7e23a1d8ed231f1",
+   "title": "put_down_a_fork.wav",
+   "by": "14FPanskaKremenakova_Marie",
+   "page": "https://freesound.org/s/418520/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.93,
+    2.28
+   ],
+   "concern": "المسجَّل شوكة توضع."
+  },
+  {
+   "id": "cloth-snap",
+   "ar": "قماش يخفق ثم يشتدّ",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/cloth-snap.wav",
+   "sec": 2.0,
+   "sha256": "ef9165917533ba304c6db6be4bca32f7e2b74416b140dc18f742bdf00f0d4045",
+   "title": "flapping cloth.wav",
+   "by": "memuse",
+   "page": "https://freesound.org/s/280205/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "grapes-press",
+   "ar": "عصر العنب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/grapes-press.wav",
+   "sec": 1.1,
+   "sha256": "02651614390ccf14ad570d351ee149b77c61db8d11650a464013f7608aaa2f7a",
+   "title": "Soapy Hands",
+   "by": "LampEight",
+   "page": "https://freesound.org/s/178021/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    5.5,
+    6.6
+   ],
+   "concern": "المسجَّل يدان بصابون. تأكّد بسمعك أنه غير منفّر."
+  },
+  {
+   "id": "scale-metal",
+   "ar": "كفّة الميزان",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/scale-metal.wav",
+   "sec": 1.12,
+   "sha256": "83f7ee8b81460567d8df5132dc7cfe9ed62c7542d9a4b73ded14143817d1e3d3",
+   "title": "Setting Pan Down.wav",
+   "by": "Kane53126",
+   "page": "https://freesound.org/s/257937/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.38,
+    1.5
+   ]
+  },
+  {
+   "id": "carve-wood",
+   "ar": "نحت الخشب",
+   "group": "story-objects",
+   "kind": "loop",
+   "file": "assets/sfx/story-objects/carve-wood.wav",
+   "sec": 4.9,
+   "sha256": "7abb513657d38caa41ab906d6c5616d9a5f89e3861a37b992cfe74c525a1dd38",
+   "title": "chisels-on-wood.aiff",
+   "by": "Simsym23",
+   "page": "https://freesound.org/s/256953/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    1.3,
+    7.7
+   ]
+  },
+  {
+   "id": "chop-wood",
+   "ar": "قطع الحطب",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/chop-wood.wav",
+   "sec": 0.38,
+   "sha256": "76f6b380040368d5f7d5156c44acb5b38920eda33b8e09fcc353f86f94f56719",
+   "title": "Wood - Chopping 1",
+   "by": "ldezem",
+   "page": "https://freesound.org/s/386223/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "id": "staff-down",
+   "ar": "عصا تقع على الحجارة",
+   "group": "story-objects",
+   "kind": "one-shot",
+   "file": "assets/sfx/story-objects/staff-down.wav",
+   "sec": 0.5,
+   "sha256": "5e4aa3472146b9aa7d5f6ee348c2b86f4097497c4e4dc02138e1aefd98fc23e2",
+   "title": "Clatter wood_04.wav",
+   "by": "Adam_N",
+   "page": "https://freesound.org/s/349263/",
+   "licence": "CC0 1.0",
+   "evidence": "FSD50K record: http://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "FSD50K",
+   "cut": [
+    0.25,
+    0.75
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "id": "tex-terracotta-tiles",
+   "ar": "بلاط الفناء الطيني",
+   "title": "Patio Tiles",
+   "by": "Dario Barresi",
+   "page": "https://polyhaven.com/a/patio_tiles",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain. (polyhaven.com/license)",
+   "source": "Poly Haven",
+   "where": "فناء البيت",
+   "maps": {
+    "color": "assets/textures/tex-terracotta-tiles/color.jpg",
+    "normal": "assets/textures/tex-terracotta-tiles/normal.jpg",
+    "arm": "assets/textures/tex-terracotta-tiles/arm.jpg"
+   },
+   "preview": "assets/textures/tex-terracotta-tiles/preview.jpg",
+   "sha256": {
+    "color.jpg": "bc9a54329dc5b3aa90b388a9b743a50b39f429393537acd63f715aa88e3f72d6",
+    "normal.jpg": "984682eda2d632a1f45f0c4633079f43178450374ea5f2311a110f717f10f560",
+    "arm.jpg": "f41ad8d9af902ebccaadb888548dfc130d0b979da4f0e386b6b67cbd8c9fdeec"
+   }
+  },
+  {
+   "id": "tex-plaster-cream",
+   "ar": "جدار البيت الكريمي",
+   "title": "Beige Wall 001",
+   "by": "Dimitrios Savva, Rico Cilliers",
+   "page": "https://polyhaven.com/a/beige_wall_001",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "where": "كل مشاهد البيت",
+   "maps": {
+    "color": "assets/textures/tex-plaster-cream/color.jpg",
+    "normal": "assets/textures/tex-plaster-cream/normal.jpg",
+    "arm": "assets/textures/tex-plaster-cream/arm.jpg"
+   },
+   "preview": "assets/textures/tex-plaster-cream/preview.jpg",
+   "sha256": {
+    "color.jpg": "72104704d0b9bd3713c5f6238971252b63eccf6e61263059c674caa8f3d0fa6d",
+    "normal.jpg": "cec747be50f91da0693986080b6f59ef868d53cb2ab7d577982165ece63ed75e",
+    "arm.jpg": "2382c7cccde8baedb61830a3c61264c5567aca4fbf825425fcc0544d40323f3d"
+   },
+   "note": "لونه رمادي. لوّن الخامة بالكريمي #F6EFE2."
+  },
+  {
+   "id": "tex-wood-table",
+   "ar": "خشب الطاولة",
+   "title": "Rosewood Veneer 02",
+   "by": "Jenelle van Heerden",
+   "page": "https://polyhaven.com/a/rosewood_veneer_02",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "where": "كل مشاهد البيت",
+   "maps": {
+    "color": "assets/textures/tex-wood-table/color.jpg",
+    "normal": "assets/textures/tex-wood-table/normal.jpg",
+    "arm": "assets/textures/tex-wood-table/arm.jpg"
+   },
+   "preview": "assets/textures/tex-wood-table/preview.jpg",
+   "sha256": {
+    "color.jpg": "f4085bf7554ff14ed8b8a39154dbeef12c12b66f7ceec763963d7be0c7fd6a40",
+    "normal.jpg": "3d186abe4523a805172fb8417f46aab34edcd3d8f3546400bc3e567dd099b21e",
+    "arm.jpg": "d59882820d77a3a180584b23d4b326bbf9152a2900045f4749a0fe30ab3ba8d5"
+   }
+  },
+  {
+   "id": "tex-rug",
+   "ar": "سجادة الركن الداخلي",
+   "title": "Carpet 015",
+   "by": "ambientCG",
+   "page": "https://ambientcg.com/a/Carpet015",
+   "licence": "CC0 1.0",
+   "evidence": "All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License. (docs.ambientcg.com/license)",
+   "source": "ambientCG",
+   "maps": {
+    "color": "assets/textures/tex-rug/color.jpg",
+    "normal": "assets/textures/tex-rug/normal.jpg",
+    "rough": "assets/textures/tex-rug/rough.jpg",
+    "ao": "assets/textures/tex-rug/ao.jpg"
+   },
+   "preview": "assets/textures/tex-rug/preview.jpg",
+   "sha256": {
+    "color.jpg": "3d0af57bf282a8b4fe61641d3b482052df3f9ead626b8db85524dbf61d9b74da",
+    "normal.jpg": "a8d6bd6b8abc1ec3ab7a4734f6d203d64ea9ef9bbfae02793007d37225a18c39",
+    "rough.jpg": "42f46459671e2077d2b0f0791a76121207d95c8b5f1fe4395992e75314313250",
+    "ao.jpg": "a950333d17e2b1d263ebfe9a3fc00f4d2675a0b49f3e44494b9828d2b4d8ae76"
+   }
+  },
+  {
+   "id": "tex-sand",
+   "ar": "رمل الصحراء",
+   "title": "Ground 097",
+   "by": "ambientCG",
+   "page": "https://ambientcg.com/a/Ground097",
+   "licence": "CC0 1.0",
+   "evidence": "All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.",
+   "source": "ambientCG",
+   "maps": {
+    "color": "assets/textures/tex-sand/color.jpg",
+    "normal": "assets/textures/tex-sand/normal.jpg",
+    "rough": "assets/textures/tex-sand/rough.jpg",
+    "ao": "assets/textures/tex-sand/ao.jpg"
+   },
+   "preview": "assets/textures/tex-sand/preview.jpg",
+   "sha256": {
+    "color.jpg": "e9ae2d0e3b36bb15fbc665c8c06a2313eeb99ca2fdff3dcccde409c33274c562",
+    "normal.jpg": "54da98b45f53c680729135e38635e6e3f187f9341358699f4576641268684d17",
+    "rough.jpg": "a85f86b8d39ce552adf5eaee84a47439b7ab3db461f375588e10e920a1d55e5f",
+    "ao.jpg": "def6da0b3a9019c66846581fa465a69e19891317556cd6b17d9e621eecb2ba21"
+   }
+  },
+  {
+   "id": "tex-dirt-road",
+   "ar": "طريق ترابي",
+   "title": "Dirt Floor",
+   "by": "eye-candy.xyz",
+   "page": "https://polyhaven.com/a/dirt_floor",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-dirt-road/color.jpg",
+    "normal": "assets/textures/tex-dirt-road/normal.jpg",
+    "arm": "assets/textures/tex-dirt-road/arm.jpg"
+   },
+   "preview": "assets/textures/tex-dirt-road/preview.jpg",
+   "sha256": {
+    "color.jpg": "6c2e7f1c5eab8239fec561f255c607d0e3a86046925ba3a8b9340805efc1ab62",
+    "normal.jpg": "9481dc2cee97b240ca10dc1cd60fec834a85e455aaa7d2a584396ea10210c2c0",
+    "arm.jpg": "2ebe4b443a6679aab1efea2247da1d16b79dfc488d50f31f4763bb7b8d5d7d7e"
+   }
+  },
+  {
+   "id": "tex-soil",
+   "ar": "تربة محفورة",
+   "title": "Farm Soil",
+   "by": "Amal Kumar",
+   "page": "https://polyhaven.com/a/farm_soil",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-soil/color.jpg",
+    "normal": "assets/textures/tex-soil/normal.jpg",
+    "arm": "assets/textures/tex-soil/arm.jpg"
+   },
+   "preview": "assets/textures/tex-soil/preview.jpg",
+   "sha256": {
+    "color.jpg": "bfa2850109d1018ecb25342d9f17a5a81e826f7c67edfcaa7c878b60e62cc010",
+    "normal.jpg": "d67b68bf19c1176af28b19cbc55e13365ef4653faa7a00650fe9ffed5e03b35a",
+    "arm.jpg": "77612d6d3ebd9229843d1e277c87a5f63583d5cbfa9e92a79f39730b8ac468a5"
+   }
+  },
+  {
+   "id": "tex-burnt-ground",
+   "ar": "أرض البستان السوداء",
+   "title": "Farm Soil",
+   "by": "Amal Kumar",
+   "page": "https://polyhaven.com/a/farm_soil",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-burnt-ground/color.jpg",
+    "normal": "assets/textures/tex-burnt-ground/normal.jpg",
+    "arm": "assets/textures/tex-burnt-ground/arm.jpg"
+   },
+   "preview": "assets/textures/tex-burnt-ground/preview.jpg",
+   "sha256": {
+    "color.jpg": "6505d20fd3678d76620a8a27529df47d075b0f2ed86c5fdcb509abfa1819f28c",
+    "normal.jpg": "d67b68bf19c1176af28b19cbc55e13365ef4653faa7a00650fe9ffed5e03b35a",
+    "arm.jpg": "77612d6d3ebd9229843d1e277c87a5f63583d5cbfa9e92a79f39730b8ac468a5"
+   },
+   "note": "التربة الداكنة نفسها بعد أن غمّقنا لونها."
+  },
+  {
+   "id": "tex-rock-cliff",
+   "ar": "صخر الجبل والكهف",
+   "title": "Rock Face 03",
+   "by": "Dario Barresi, Rico Cilliers",
+   "page": "https://polyhaven.com/a/rock_face_03",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-rock-cliff/color.jpg",
+    "normal": "assets/textures/tex-rock-cliff/normal.jpg",
+    "arm": "assets/textures/tex-rock-cliff/arm.jpg"
+   },
+   "preview": "assets/textures/tex-rock-cliff/preview.jpg",
+   "sha256": {
+    "color.jpg": "ea48e0e47ad42c8bd312476178b1248ec66f0eb19156a26a1c222f2a40caaf2d",
+    "normal.jpg": "c6423169583f31715cf0636954bad524e806848a5f2861fcea6794275f726ff0",
+    "arm.jpg": "a1f8e60eaf4f119071840e36e165d3a9185be62bd3ac7068ab6d886aa639d29f"
+   }
+  },
+  {
+   "id": "tex-ship-planks",
+   "ar": "ألواح السفينة",
+   "title": "Wood Planks",
+   "by": "Amal Kumar",
+   "page": "https://polyhaven.com/a/wood_planks",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-ship-planks/color.jpg",
+    "normal": "assets/textures/tex-ship-planks/normal.jpg",
+    "arm": "assets/textures/tex-ship-planks/arm.jpg"
+   },
+   "preview": "assets/textures/tex-ship-planks/preview.jpg",
+   "sha256": {
+    "color.jpg": "3b0669f683e4bf10f5a55a381cfa9669a7b8dfd921901829daa3b35acc2bbdec",
+    "normal.jpg": "d02abf113e17a8abe97e1be3e9d6d88add242e8c2291e2200d37aa8c68909f25",
+    "arm.jpg": "42ffe7f755e1a74c051342e8e5d48e573b6640f4313549f04ea127f19248babd"
+   }
+  },
+  {
+   "id": "tex-well-stone",
+   "ar": "حجارة البئر",
+   "title": "Medieval Blocks 03",
+   "by": "Rob Tuytel",
+   "page": "https://polyhaven.com/a/medieval_blocks_03",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-well-stone/color.jpg",
+    "normal": "assets/textures/tex-well-stone/normal.jpg",
+    "arm": "assets/textures/tex-well-stone/arm.jpg"
+   },
+   "preview": "assets/textures/tex-well-stone/preview.jpg",
+   "sha256": {
+    "color.jpg": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+    "normal.jpg": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+    "arm.jpg": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db"
+   }
+  },
+  {
+   "id": "tex-clay",
+   "ar": "فخّار الجرّة",
+   "title": "Clay Plaster",
+   "by": "Amal Kumar",
+   "page": "https://polyhaven.com/a/clay_plaster",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-clay/color.jpg",
+    "normal": "assets/textures/tex-clay/normal.jpg",
+    "arm": "assets/textures/tex-clay/arm.jpg"
+   },
+   "preview": "assets/textures/tex-clay/preview.jpg",
+   "sha256": {
+    "color.jpg": "82e43c68bddebb55a18577ae3cb0d01c02c23f086d342a854ff8a174d9f4fd73",
+    "normal.jpg": "359f814292005ab16be86807678a4a51e8256a87c282ebf5f5333ce18c428fba",
+    "arm.jpg": "f1a6f4c5aa27147b77e9b66a13d96b53814c8b4eb604074e74556ecfa9cabf7e"
+   }
+  },
+  {
+   "id": "tex-parchment",
+   "ar": "ورق الرسالة وعالم القصة",
+   "title": "Paper 005",
+   "by": "ambientCG",
+   "page": "https://ambientcg.com/a/Paper005",
+   "licence": "CC0 1.0",
+   "evidence": "All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.",
+   "source": "ambientCG",
+   "where": "عالم القصة كله",
+   "maps": {
+    "color": "assets/textures/tex-parchment/color.jpg",
+    "normal": "assets/textures/tex-parchment/normal.jpg",
+    "rough": "assets/textures/tex-parchment/rough.jpg"
+   },
+   "preview": "assets/textures/tex-parchment/preview.jpg",
+   "sha256": {
+    "color.jpg": "128d5ba17844798610b14e66f98970edc575afde388dccec33e1ff1c082abfe1",
+    "normal.jpg": "30e5f8f5c11c3ca028729f27ea79443c4342996ed033285642ebafb009e955fa",
+    "rough.jpg": "52da917d7aeac52e5941ded68c7c5c9ecace4d1ade0b29b4b0499deb2b7cab4c"
+   }
+  },
+  {
+   "id": "tex-grass",
+   "ar": "عشب جاف",
+   "title": "Grass 005",
+   "by": "ambientCG",
+   "page": "https://ambientcg.com/a/Grass005",
+   "licence": "CC0 1.0",
+   "evidence": "All ambientCG assets are provided under the Creative Commons CC0 1.0 Universal License.",
+   "source": "ambientCG",
+   "maps": {
+    "color": "assets/textures/tex-grass/color.jpg",
+    "normal": "assets/textures/tex-grass/normal.jpg",
+    "rough": "assets/textures/tex-grass/rough.jpg",
+    "ao": "assets/textures/tex-grass/ao.jpg"
+   },
+   "preview": "assets/textures/tex-grass/preview.jpg",
+   "sha256": {
+    "color.jpg": "a0d71a63960a6636a7170b3595f598d4165403d725d6566e9868b647bf52fd80",
+    "normal.jpg": "f89e3a1701511d379a9772774ec6b9d7b7ccf3e944fdcc2b98c09dee4cfd804f",
+    "rough.jpg": "04ca3a66eee6105cac9754ac773ffd4ee63ca2222984554c4c04b0cdca80da26",
+    "ao.jpg": "1e574ee1aebfeb797e115f579454a317faa770d15169baf4cfe91371074ccffd"
+   },
+   "note": "خفّفنا خضرته ليناسب ألوان الحلقات."
+  },
+  {
+   "id": "tex-leather",
+   "ar": "جلد الخفّ",
+   "title": "Brown Leather",
+   "by": "Rob Tuytel",
+   "page": "https://polyhaven.com/a/brown_leather",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-leather/color.jpg",
+    "normal": "assets/textures/tex-leather/normal.jpg",
+    "arm": "assets/textures/tex-leather/arm.jpg"
+   },
+   "preview": "assets/textures/tex-leather/preview.jpg",
+   "sha256": {
+    "color.jpg": "7e9e1d6566d1fd91d4ceb4966c4820361e85d53a7a828b6bab3b2a093a876cd1",
+    "normal.jpg": "506a0b7650c2dea285e247f26ed2d0d6ec38fc10dd584359f0d203e9c082236d",
+    "arm.jpg": "8f40d242830b2c1310470abfaf2df15f52658d01c21d97dd96f0679589677de1"
+   }
+  },
+  {
+   "id": "tex-cracked-earth",
+   "ar": "أرض متشقّقة",
+   "title": "Mud Cracked Dry 03",
+   "by": "Dario Barresi, Dimitrios Savva",
+   "page": "https://polyhaven.com/a/mud_cracked_dry_03",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain. (polyhaven.com/license)",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-cracked-earth/color.jpg",
+    "normal": "assets/textures/tex-cracked-earth/normal.jpg",
+    "arm": "assets/textures/tex-cracked-earth/arm.jpg"
+   },
+   "preview": "assets/textures/tex-cracked-earth/preview.jpg",
+   "sha256": {
+    "color.jpg": "b49e3d76bbb142c30ce938327f42ffdfd465429dd694fb5c2b731de08d7f6310",
+    "normal.jpg": "f9fc5aa9b9e9c5d67cc77f9f6e95bdddcc6abe97400300603721f1dff4171e69",
+    "arm.jpg": "83acc902bcf35670c9e6aed46c9d5d5f291553ea3cdd7c4c2edfefcc428bbc86"
+   }
+  },
+  {
+   "id": "tex-pale-brick",
+   "ar": "طوب فاتح",
+   "title": "Whitewashed Brick",
+   "by": "Charlotte Baglioni",
+   "page": "https://polyhaven.com/a/whitewashed_brick",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain. (polyhaven.com/license)",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-pale-brick/color.jpg",
+    "normal": "assets/textures/tex-pale-brick/normal.jpg",
+    "arm": "assets/textures/tex-pale-brick/arm.jpg"
+   },
+   "preview": "assets/textures/tex-pale-brick/preview.jpg",
+   "sha256": {
+    "color.jpg": "a2cb551d73a4488cc5816c1ca48e9114875d8c2f3f0f39947b6dfcd913d792f3",
+    "normal.jpg": "227733808f4c072aa28244024808a8e2e828d5ec066fbdcba8febd207dc00258",
+    "arm.jpg": "54e0b4696ed58e40f4dc5d09a4f65889e5282e5aaaa139e0cefc044e5c16ad38"
+   }
+  },
+  {
+   "id": "tex-stone-blocks",
+   "ar": "حجارة الجدار",
+   "title": "Sandstone Blocks 05",
+   "by": "Rob Tuytel",
+   "page": "https://polyhaven.com/a/sandstone_blocks_05",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain. (polyhaven.com/license)",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-stone-blocks/color.jpg",
+    "normal": "assets/textures/tex-stone-blocks/normal.jpg",
+    "arm": "assets/textures/tex-stone-blocks/arm.jpg"
+   },
+   "preview": "assets/textures/tex-stone-blocks/preview.jpg",
+   "sha256": {
+    "color.jpg": "d17c322d9e793ab9fc198948a34f2632595560471ff8714f2b0e052bc75c9ee3",
+    "normal.jpg": "ab42361855310d8de9b11470c6b21e512c9926decd5548dc9e9d72bd6cc06f3e",
+    "arm.jpg": "6bc226c4985aee587db5995754069dc2f01f6295cc997db3ebbebc6a33578e4d"
+   }
+  },
+  {
+   "id": "tex-wet-clay",
+   "ar": "طين رطب",
+   "title": "Clay Floor 001",
+   "by": "Dimitrios Savva, Rico Cilliers",
+   "page": "https://polyhaven.com/a/clay_floor_001",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain. (polyhaven.com/license)",
+   "source": "Poly Haven",
+   "maps": {
+    "color": "assets/textures/tex-wet-clay/color.jpg",
+    "normal": "assets/textures/tex-wet-clay/normal.jpg",
+    "arm": "assets/textures/tex-wet-clay/arm.jpg"
+   },
+   "preview": "assets/textures/tex-wet-clay/preview.jpg",
+   "sha256": {
+    "color.jpg": "e8317f242a8260676ac6fa9c5370abe359520f201f22ca10bf5cdd47ee5b0481",
+    "normal.jpg": "de22f48cddc12d3c3e13361eb590eadb4828917c016c9b4df0f937ad1f0a9cf2",
+    "arm.jpg": "b5658c3bc15e410ead20de006a212ea8468eaa62b0afe07033776c566d405adc"
+   }
+  }
+ ],
+ "skies": [
+  {
+   "id": "sky-dusk",
+   "ar": "غروب البيت",
+   "title": "Qwantani Dusk 2 (Pure Sky)",
+   "by": "Greg Zaal, Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-dusk.hdr",
+   "preview": "assets/skies/sky-dusk.jpg",
+   "sha256": {
+    "sky-dusk.hdr": "56dc9cb681f2641c08377e20e83fa5e4865fd900bcce26a15a1883580139b5e2"
+   }
+  },
+  {
+   "id": "sky-golden",
+   "ar": "ضوء ذهبي للقصة",
+   "title": "Qwantani Sunset (Pure Sky)",
+   "by": "Greg Zaal, Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_sunset_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-golden.hdr",
+   "preview": "assets/skies/sky-golden.jpg",
+   "sha256": {
+    "sky-golden.hdr": "e90f2130848de0364b76d2b3da7a72ce31bbb95d66bd86d5b4f85f0626421b8d"
+   }
+  },
+  {
+   "id": "sky-noon-desert",
+   "ar": "ظهيرة الصحراء",
+   "title": "Qwantani Noon (Pure Sky)",
+   "by": "Greg Zaal, Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_noon_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-noon-desert.hdr",
+   "preview": "assets/skies/sky-noon-desert.jpg",
+   "sha256": {
+    "sky-noon-desert.hdr": "7b51637c363377f25bcd1df8ab679127353de7f7ee0622b046f392e822e2ec76"
+   }
+  },
+  {
+   "id": "sky-sunrise",
+   "ar": "شروق",
+   "title": "Qwantani Sunrise (Pure Sky)",
+   "by": "Greg Zaal, Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_sunrise_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-sunrise.hdr",
+   "preview": "assets/skies/sky-sunrise.jpg",
+   "sha256": {
+    "sky-sunrise.hdr": "af34ac1f1e859b44956eda8f6eedc2b8fc0b71a2beac74a5a365fab03f20f574"
+   }
+  },
+  {
+   "id": "sky-night",
+   "ar": "ليل بنجوم",
+   "title": "Qwantani Moonrise (Pure Sky)",
+   "by": "Greg Zaal, Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_moonrise_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-night.hdr",
+   "preview": "assets/skies/sky-night.jpg",
+   "sha256": {
+    "sky-night.hdr": "6505b4c9869ed519772d90cc88e1fe9aa8e0fdfa86c7d7826c55f94a253fce6d"
+   }
+  },
+  {
+   "id": "sky-overcast",
+   "ar": "غيم ومطر",
+   "title": "Overcast Soil (Pure Sky)",
+   "by": "Jarod Guest, Sergej Majboroda",
+   "page": "https://polyhaven.com/a/overcast_soil_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-overcast.hdr",
+   "preview": "assets/skies/sky-overcast.jpg",
+   "sha256": {
+    "sky-overcast.hdr": "2dbbbbb1323a8e8989db2e8306bd13099b215539e5adba41b85738a250a7904e"
+   }
+  },
+  {
+   "id": "sky-morning",
+   "ar": "صباح صافٍ",
+   "title": "Qwantani Morning (Pure Sky)",
+   "by": "Jarod Guest",
+   "page": "https://polyhaven.com/a/qwantani_morning_puresky",
+   "licence": "CC0 1.0",
+   "evidence": "Our assets are all licensed as CC0, which is effectively Public Domain even in jurisdictions that do not support the Public Domain.",
+   "source": "Poly Haven",
+   "file": "assets/skies/sky-morning.hdr",
+   "preview": "assets/skies/sky-morning.jpg",
+   "sha256": {
+    "sky-morning.hdr": "13bb5d5bfbccf8fbda8b67c5e2fc878391a316ab357ed00ae3254d76bc916e2c"
+   }
+  }
+ ],
+ "models": [
+  {
+   "id": "mdl-dog",
+   "ar": "كلب",
+   "title": "Shiba Inu",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/y4wdQpg767",
+   "licence": "CC0 1.0",
+   "evidence": "Model page data: \"Licence\":\"CC0 1.0\", linking to https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-dog.glb",
+   "preview": "assets/models/mdl-dog.jpg",
+   "tris": 1950,
+   "size": [
+    1.071,
+    3.092,
+    4.165
+   ],
+   "clips": [
+    "Eating",
+    "Gallop",
+    "Gallop_Jump",
+    "Idle",
+    "Idle_2",
+    "Idle_2_HeadLow",
+    "Jump_ToIdle",
+    "Walk"
+   ],
+   "sha256": {
+    "mdl-dog.glb": "9cbd4f1e12f85024126eab6a2c5706c099196df1a10db74e6c8b67bac3fff54a"
+   }
+  },
+  {
+   "id": "mdl-sheep",
+   "ar": "خروف",
+   "title": "Sheep",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/C39AUXUUes",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-sheep.glb",
+   "preview": "assets/models/mdl-sheep.jpg",
+   "tris": 610,
+   "size": [
+    2.225,
+    4.363,
+    5.917
+   ],
+   "clips": [
+    "Idle",
+    "Jump"
+   ],
+   "sha256": {
+    "mdl-sheep.glb": "91aedec323b54d42b802b065b2f5005daea527b0a379a9f3fe90f3258f3c2382"
+   }
+  },
+  {
+   "id": "mdl-cow",
+   "ar": "بقرة",
+   "title": "Cow",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/26zM1outCr",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-cow.glb",
+   "preview": "assets/models/mdl-cow.jpg",
+   "tris": 2450,
+   "size": [
+    2.343,
+    4.586,
+    8.117
+   ],
+   "clips": [
+    "Eating",
+    "Gallop",
+    "Gallop_Jump",
+    "Idle",
+    "Idle_2",
+    "Idle_Headlow",
+    "Jump_toIdle",
+    "Walk"
+   ],
+   "sha256": {
+    "mdl-cow.glb": "aa0dfbd619bc14838b48f6db02a56c2ee96f055930d957fcc5ef63af567b21ce"
+   }
+  },
+  {
+   "id": "mdl-horse",
+   "ar": "حصان",
+   "title": "Horse",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/qvTrSG9pZF",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-horse.glb",
+   "preview": "assets/models/mdl-horse.jpg",
+   "tris": 2182,
+   "size": [
+    1.411,
+    4.855,
+    5.718
+   ],
+   "clips": [
+    "Eating",
+    "Gallop",
+    "Gallop_Jump",
+    "Idle",
+    "Idle_2",
+    "Idle_Headlow",
+    "Jump_toIdle",
+    "Walk"
+   ],
+   "sha256": {
+    "mdl-horse.glb": "fae7a7ec91e0d6a33554efb896fac9c4e8c632644183bcb8cc962f673d3ce609"
+   }
+  },
+  {
+   "id": "mdl-whale",
+   "ar": "حوت",
+   "title": "Whale",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/JGFwp6xWgk",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-whale.glb",
+   "preview": "assets/models/mdl-whale.jpg",
+   "tris": 447,
+   "size": [
+    3.952,
+    3.307,
+    10.075
+   ],
+   "clips": [
+    "Swim"
+   ],
+   "sha256": {
+    "mdl-whale.glb": "153d6814c67039378fce22d4c347ed35d7febf2bedac866de91cf9b5dd7945f2"
+   }
+  },
+  {
+   "id": "mdl-ship",
+   "ar": "سفينة خشبية",
+   "title": "Boat",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/OknDJkGeJ8",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-ship.glb",
+   "preview": "assets/models/mdl-ship.jpg",
+   "tris": 172,
+   "size": [
+    0.365,
+    0.157,
+    0.668
+   ],
+   "sha256": {
+    "mdl-ship.glb": "971239c4d24de2a30385acd94c09d9f76ea825488db135c88d7b3bc8c0cd5d05"
+   },
+   "note": "قارب صغير. السفينة الكبيرة تحتاج سطحًا ومنحدرًا."
+  },
+  {
+   "id": "mdl-well",
+   "ar": "بئر حجرية",
+   "own": true,
+   "file": "assets/models/mdl-well.glb",
+   "preview": "assets/models/mdl-well.jpg",
+   "tris": 31284,
+   "size": [
+    1.321,
+    0.775,
+    1.339
+   ],
+   "sha256": {
+    "mdl-well.glb": "0ca926553db326660288d59f1ec549c93d12e67056444459e14a01533093970b"
+   },
+   "note": "بلا سقف ولا أعمدة، حتى لا تتقاطع الأخشاب."
+  },
+  {
+   "id": "mdl-tree",
+   "ar": "شجرة وارفة (تين)",
+   "title": "Tree",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/i4QMw4L64D",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-tree.glb",
+   "preview": "assets/models/mdl-tree.jpg",
+   "tris": 2412,
+   "size": [
+    4.266,
+    5.589,
+    2.64
+   ],
+   "sha256": {
+    "mdl-tree.glb": "c894e2487a9bdf8fbd6658799340d8a2e52e0fc68952d13212a70d5895f4fc5c"
+   }
+  },
+  {
+   "id": "mdl-tree-bare",
+   "ar": "شجرة عارية",
+   "title": "Dead Tree",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/16MPvqwlmE",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-tree-bare.glb",
+   "preview": "assets/models/mdl-tree-bare.jpg",
+   "tris": 562,
+   "size": [
+    2.971,
+    4.382,
+    1.105
+   ],
+   "sha256": {
+    "mdl-tree-bare.glb": "6b7f6b4fe7ef9adf15cff5e910294b5ff06be1e634be86db89738d4c10a33815"
+   }
+  },
+  {
+   "id": "mdl-palm",
+   "ar": "نخلة",
+   "title": "Palm Tree",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/A6cKJYFsIb",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-palm.glb",
+   "preview": "assets/models/mdl-palm.jpg",
+   "tris": 3134,
+   "size": [
+    2.863,
+    2.689,
+    2.753
+   ],
+   "sha256": {
+    "mdl-palm.glb": "ae8c66e5e2206c5efd12c2cf96b9064f643076c2d8bac5f3c5f457b2ee6491ca"
+   }
+  },
+  {
+   "id": "mdl-rocks",
+   "ar": "صخور",
+   "title": "Rocks",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/Gl3pcrdnpW",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-rocks.glb",
+   "preview": "assets/models/mdl-rocks.jpg",
+   "tris": 426,
+   "size": [
+    0.392,
+    0.19,
+    0.461
+   ],
+   "sha256": {
+    "mdl-rocks.glb": "93ff7c3cca2adcd6543a493aa1722a75e0f9cb98e43248781e08a0ff0f760d38"
+   }
+  },
+  {
+   "id": "mdl-grass",
+   "ar": "عشب",
+   "title": "Grass Wispy",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/Msr9zx66VU",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-grass.glb",
+   "preview": "assets/models/mdl-grass.jpg",
+   "tris": 494,
+   "size": [
+    1.322,
+    1.072,
+    1.21
+   ],
+   "sha256": {
+    "mdl-grass.glb": "5b52b380be4faeaf0d6e7a0efdc85dd74310935ed410c82968b4e2a82479e6a0"
+   }
+  },
+  {
+   "id": "mdl-jar",
+   "ar": "جرّة فخّار",
+   "title": "Ceramic Pot Large",
+   "by": "MilkAndBanana",
+   "page": "https://poly.pizza/m/fHMy0Xrb0V",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-jar.glb",
+   "preview": "assets/models/mdl-jar.jpg",
+   "tris": 440,
+   "size": [
+    5.335,
+    3.577,
+    5.074
+   ],
+   "sha256": {
+    "mdl-jar.glb": "2bcab597510a51ee49309050f611a7b16e6e727d11fe3802a9540107f903dfc8"
+   }
+  },
+  {
+   "id": "mdl-coin",
+   "ar": "نقود بلا نقش وجه",
+   "title": "Coins",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/VaGFKE0n0F",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-coin.glb",
+   "preview": "assets/models/mdl-coin.jpg",
+   "tris": 2024,
+   "size": [
+    0.457,
+    0.344,
+    0.635
+   ],
+   "sha256": {
+    "mdl-coin.glb": "6865d9f4819dc78002c71e0f963e5aa3866cf6b0f7a372e2f8de6b3694331e35"
+   }
+  },
+  {
+   "id": "mdl-letter",
+   "ar": "رسالة ملفوفة",
+   "title": "Scroll",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/MWGB9nxMIc",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-letter.glb",
+   "preview": "assets/models/mdl-letter.jpg",
+   "tris": 956,
+   "size": [
+    1.478,
+    0.238,
+    0.251
+   ],
+   "sha256": {
+    "mdl-letter.glb": "8fac47752a27580e0b5ebaf067e920235f1f129737773481163a1603b4b90017"
+   }
+  },
+  {
+   "id": "mdl-basket",
+   "ar": "سلّة",
+   "own": true,
+   "file": "assets/models/mdl-basket.glb",
+   "preview": "assets/models/mdl-basket.jpg",
+   "tris": 35016,
+   "size": [
+    0.961,
+    1.012,
+    0.966
+   ],
+   "sha256": {
+    "mdl-basket.glb": "10d880ec947c4e7903063f4e79dd7c13b6f852891d50125d0a815e22b839102c"
+   },
+   "note": "سلّة مجدولة بيد واحدة."
+  },
+  {
+   "id": "mdl-bowl",
+   "ar": "صحن",
+   "title": "Bowl",
+   "by": "Kay Lousberg",
+   "page": "https://poly.pizza/m/c8KfkHCEnu",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-bowl.glb",
+   "preview": "assets/models/mdl-bowl.jpg",
+   "tris": 256,
+   "size": [
+    0.95,
+    0.3,
+    0.95
+   ],
+   "sha256": {
+    "mdl-bowl.glb": "cc4484004b4f70f2edf4329880de7a26baa19ac164cab51da4d23c5738b9bb8e"
+   }
+  },
+  {
+   "id": "mdl-hammer",
+   "ar": "مطرقة خشبية",
+   "title": "Mallet",
+   "by": "CreativeTrio",
+   "page": "https://poly.pizza/m/OwK7SlAysq",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-hammer.glb",
+   "preview": "assets/models/mdl-hammer.jpg",
+   "tris": 102,
+   "size": [
+    0.114,
+    0.071,
+    0.316
+   ],
+   "sha256": {
+    "mdl-hammer.glb": "5f6e051b9a8a42276a9f0052a2bfb0274b37c0c4a70414464281718ac61b6603"
+   }
+  },
+  {
+   "id": "mdl-planks",
+   "ar": "ألواح خشب",
+   "title": "Planks",
+   "by": "Kay Lousberg",
+   "page": "https://poly.pizza/m/5m4LLpNl2M",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-planks.glb",
+   "preview": "assets/models/mdl-planks.jpg",
+   "tris": 164,
+   "size": [
+    2,
+    0.2,
+    2
+   ],
+   "sha256": {
+    "mdl-planks.glb": "9f7a859c203f779432e0fdd9de777aa413ae7506bd4eadf0e6db9a93f7891947"
+   }
+  },
+  {
+   "id": "mdl-gate",
+   "ar": "بوابة وسور",
+   "own": true,
+   "file": "assets/models/mdl-gate.glb",
+   "preview": "assets/models/mdl-gate.jpg",
+   "tris": 5072,
+   "size": [
+    1.49,
+    1.18,
+    0.33
+   ],
+   "sha256": {
+    "mdl-gate.glb": "d8b663b31f5b49d6f233da6c7cc43545d8b3a5f59c70aa9390467d0410b8ce88"
+   },
+   "note": "ألواح متلاصقة، والدرفة تدور حول مفصلها."
+  },
+  {
+   "id": "mdl-house",
+   "ar": "بيت طيني بسيط",
+   "title": "Wall Doorway",
+   "by": "Kenney",
+   "page": "https://poly.pizza/m/8PcjloG3fl",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-house.glb",
+   "preview": "assets/models/mdl-house.jpg",
+   "tris": 120,
+   "size": [
+    1,
+    1.29,
+    0.089
+   ],
+   "sha256": {
+    "mdl-house.glb": "5adec59d4dd3dea6ded83b73e5fbfac3a459ad41f4209a7c63e4fd3e01fff97c"
+   },
+   "note": "جدار وباب فقط. ابنِ البيت الطيني حوله."
+  },
+  {
+   "id": "mdl-branch",
+   "ar": "غصن",
+   "title": "Tree Branch",
+   "by": "AssetQuest",
+   "page": "https://poly.pizza/m/w5lOZzY7lb",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-branch.glb",
+   "preview": "assets/models/mdl-branch.jpg",
+   "tris": 492,
+   "size": [
+    0.694,
+    0.704,
+    1.875
+   ],
+   "sha256": {
+    "mdl-branch.glb": "2631be1f6b9a180eae883cbafbd253fe238cfe6bf20ce511dd1d35d0c0192c96"
+   }
+  },
+  {
+   "id": "mdl-cloud",
+   "ar": "غيمة",
+   "title": "Cloud",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/P1cMV8qtN2",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-cloud.glb",
+   "preview": "assets/models/mdl-cloud.jpg",
+   "tris": 508,
+   "size": [
+    4.006,
+    2.402,
+    2.447
+   ],
+   "sha256": {
+    "mdl-cloud.glb": "682902c5c8fe3f922d0b65056234a611842cffc608c27383b73a18741d8a36b7"
+   }
+  },
+  {
+   "id": "mdl-plant",
+   "ar": "نبتة عريضة الأوراق",
+   "title": "Big Leaf Plant",
+   "by": "reyshapes",
+   "page": "https://poly.pizza/m/aKIm5k6l5F",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-plant.glb",
+   "preview": "assets/models/mdl-plant.jpg",
+   "tris": 732,
+   "size": [
+    6.008,
+    6.529,
+    4.699
+   ],
+   "sha256": {
+    "mdl-plant.glb": "ace438ba66902301e9d26b34227d3f26298d71fec6d011bcbddb7e7a3dcab8d2"
+   }
+  },
+  {
+   "id": "mdl-tent",
+   "ar": "خيمة",
+   "own": true,
+   "file": "assets/models/mdl-tent.glb",
+   "preview": "assets/models/mdl-tent.jpg",
+   "tris": 10512,
+   "sha256": {
+    "mdl-tent.glb": "4bcbb0cd2f8cc37b3132b73dd535d169c9b89064376d943fe10a2b81ef082f4b"
+   },
+   "note": "خيمة قماش بعمود واحد في الداخل، فلا تتقاطع الأعمدة."
+  },
+  {
+   "id": "mdl-cradle",
+   "ar": "مهد",
+   "own": true,
+   "file": "assets/models/mdl-cradle.glb",
+   "preview": "assets/models/mdl-cradle.jpg",
+   "tris": 37028,
+   "sha256": {
+    "mdl-cradle.glb": "c0689a88045c09a25dbf17af4fad913fc6757264bb765ee94017f8ad78118d37"
+   },
+   "note": "مهد مجدول، بلا قضبان."
+  },
+  {
+   "id": "mdl-hive",
+   "ar": "خليّة نحل",
+   "own": true,
+   "file": "assets/models/mdl-hive.glb",
+   "preview": "assets/models/mdl-hive.jpg",
+   "tris": 18312,
+   "sha256": {
+    "mdl-hive.glb": "df1d8cdf85901a050a93788b3f6604e785c2ecb8544bfda146629f6ce9c048a3"
+   },
+   "note": "خلية من حبال القش."
+  },
+  {
+   "id": "mdl-donkey",
+   "ar": "حمار",
+   "title": "Donkey",
+   "by": "Quaternius",
+   "page": "https://poly.pizza/m/qmX6nhnvp7",
+   "licence": "CC0 1.0",
+   "evidence": "\"Licence\":\"CC0 1.0\" on the model page",
+   "source": "poly.pizza",
+   "file": "assets/models/mdl-donkey.glb",
+   "preview": "assets/models/mdl-donkey.jpg",
+   "tris": 2000,
+   "size": [
+    1.166,
+    3.986,
+    4.737
+   ],
+   "clips": [
+    "Eating",
+    "Gallop",
+    "Gallop_Jump",
+    "Idle",
+    "Idle_2",
+    "Idle_Headlow",
+    "Jump_toIdle",
+    "Walk"
+   ],
+   "sha256": {
+    "mdl-donkey.glb": "b3a529f300a3d2e62db7ac02f45df42327af9740146f0b27c5cae7b5d234f1d2"
+   },
+   "note": "فيه حركة مشي وأكل ووقوف."
+  },
+  {
+   "id": "mdl-camel",
+   "ar": "جمل",
+   "title": "Dromedary Camel (rigged)",
+   "by": "Grab3D",
+   "page": "https://grab3d.com/models/animals/dromedary-camel/",
+   "licence": "CC0 1.0",
+   "evidence": "\"License CC0 1.0 · public domain\" on the model page; \"every model on Grab3D is dedicated to the public domain under CC0 1.0 Universal\" on grab3d.com/license",
+   "source": "Grab3D",
+   "file": "assets/models/mdl-camel.glb",
+   "preview": "assets/models/mdl-camel.jpg",
+   "tris": 38480,
+   "size": [
+    0.779,
+    2.146,
+    3.03
+   ],
+   "clips": [
+    "alert",
+    "idle",
+    "idle-chew",
+    "run",
+    "walk"
+   ],
+   "sha256": {
+    "mdl-camel.glb": "b339be030983123d2bd803f75671a052717ba010c24e5488a5e7ceae272d20ab",
+    "mdl-camel-original.glb": "fcd034e98d7046eebc7becbd059857b2b7a5124e7ecbd33449079a530f4c88b3"
+   },
+   "note": "بسنام واحد، بلا سرج ولا راكب ولا حبل. نسخة عدّلناها لتناسب أسلوبنا: سطح أملس ولون هادئ وعين أكبر ورأس أكبر قليلًا، ومشي أبطأ، وركض بلا قفزة عند تكراره. النسخة قبل التعديل بجانبها باسم mdl-camel-original.glb. شغّل walk بسرعته العادية، وقدّم الجمل 1.99 م في كل دورة (1.6 ثانية) مضروبة في مقياسه. تنزلق القدمان الأماميتان نحو 20 سم في الدورة، وقد تغوص الأقدام حتى 11 سم في أرض مستوية، فلا تصوّرها عن قرب. لا حركة جلوس فيه، ولا شرب: يخفض رأسه في idle-chew ويبقى فمه على ارتفاع نحو متر. وحين يخفض رأسه صوّره من الجانب، فعينه البعيدة تبرز قليلًا من الأمام. إذا بدّلت مادته فبدّل مادة الجزء camel وحده واترك العينين. صنعه الموقع بالذكاء الاصطناعي، وركّب حركاته آليًا.",
+   "original": "assets/models/mdl-camel-original.glb"
+  },
+  {
+   "id": "mdl-elephant",
+   "ar": "فيل (لعبة)",
+   "title": "Cartoon Elephant",
+   "by": "Mint",
+   "page": "https://mint.gg/free-3d-models/cartoon-elephant",
+   "licence": "CC0 1.0",
+   "evidence": "\"License CC0 1.0 Universal\" on the model page; \"Mint generated the 19,804-triangle model and applied CC0 to it, so the grant comes from the maker\"",
+   "source": "Mint",
+   "file": "assets/models/mdl-elephant.glb",
+   "preview": "assets/models/mdl-elephant.jpg",
+   "tris": 28284,
+   "size": [
+    1.892,
+    1.691,
+    1.902
+   ],
+   "sha256": {
+    "mdl-elephant.glb": "c04c406b0999d36d6ab12664ddd3dd9b80085388a8aab127a5db1e2dd92ff2c7",
+    "mdl-elephant-original.glb": "bc073d99311780b8ba3d7a320eda32420ca586127ee95533764c5fbbd2ecfaa9"
+   },
+   "note": "ثابت بلا حركات، وهذا يكفي للعبة. صغّره إلى نحو 20 سم. أذنه واسعة تصلح لتثبيت الورقة في الحلقة 112. نسخة عدّلناها لتناسب أسلوبنا: عين بنية لامعة من نوع عين الجمل، وساقان بلا دوائر بارزة. النسخة قبل التعديل بجانبها باسم mdl-elephant-original.glb. جفنه قطعة منفصلة تظهر في اللقطة القريبة جدًا. إذا بدّلت مادته فبدّل مادة الجزء elephant وحده واترك العينين. صنعه الموقع بالذكاء الاصطناعي.",
+   "original": "assets/models/mdl-elephant-original.glb"
+  },
+  {
+   "id": "mdl-elephant-army",
+   "ar": "فيل حقيقي (جيش الفيل)",
+   "title": "African Elephant",
+   "by": "Mint",
+   "page": "https://mint.gg/free-3d-models/african-elephant",
+   "licence": "CC0 1.0",
+   "evidence": "\"License CC0 1.0 Universal\" on the model page; \"Mint generated the 18,564-triangle model and applied CC0 to it, so the grant comes from the maker\"",
+   "source": "Mint",
+   "file": "assets/models/mdl-elephant-army.glb",
+   "preview": "assets/models/mdl-elephant-army.jpg",
+   "tris": 27044,
+   "size": [
+    1.541,
+    1.774,
+    1.92
+   ],
+   "sha256": {
+    "mdl-elephant-army.glb": "fa1123465cb4f45c96a386acd8e7bd7010e19601c6fcc35fe3943ea4ae3a5d68",
+    "mdl-elephant-army-original.glb": "764914110f8a8010c7313a046b7f3fa8f13035092baf425885233dd4f81d4851"
+   },
+   "note": "لأقدام الفيلة في الغبار. ثابت، فحرّك الكاميرا والغبار حوله. كبّره نحو مرتين ليبلغ حجمه الحقيقي. فيل إفريقي بلا زينة ولا سلاح. نسخة عدّلناها لتناسب أسلوبنا: سطح أملس ولون هادئ وعين أكبر من نوع عين الجمل، وبقيت أظافر الأقدام. النسخة قبل التعديل بجانبها باسم mdl-elephant-army-original.glb، وساقاها مجعّدتان. جفنه قطعة منفصلة وحافة أذنه رقيقة، فلا تصوّرهما عن قرب شديد. إذا بدّلت مادته فبدّل مادة الجزء elephant وحده واترك العينين. صنعه الموقع بالذكاء الاصطناعي.",
+   "original": "assets/models/mdl-elephant-army-original.glb"
+  },
+  {
+   "id": "mdl-bucket",
+   "ar": "دلو خشبي",
+   "own": true,
+   "file": "assets/models/mdl-bucket.glb",
+   "preview": "assets/models/mdl-bucket.jpg",
+   "tris": 6672,
+   "size": [
+    0.82,
+    1.075,
+    0.82
+   ],
+   "sha256": {
+    "mdl-bucket.glb": "2df0766bf83755f6c56f3cd80cf185d527dd582a55aeafbdc9d24c3264edc342"
+   },
+   "note": "دلو خشبي بحبل."
+  }
+ ]
+}
