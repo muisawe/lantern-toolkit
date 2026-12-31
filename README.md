@@ -8,9 +8,9 @@ Assets and tools for making short animated videos in code (three.js and GSAP), w
 
 ## License
 
-**No license is granted for this project's own code and artwork. All rights reserved.** Being able to see the repository does not give permission to use them.
+This project's own code and artwork are **free to use, change and share, including commercially, on one binding condition: no use in anything forbidden (haram) in Islam.** Read [LICENSE](LICENSE). It is not CC0, and because it limits the field of use it is not an open-source license in the OSI sense.
 
-Third-party material stays under the licenses listed below.
+Third-party material stays under the licenses listed below; the condition does not apply to it.
 
 ## Asset sources and licenses
 
@@ -19,12 +19,12 @@ Third-party material stays under the licenses listed below.
 | `assets/sfx` | Freesound, and one recording from iNaturalist | CC0 1.0 | [assets/SOURCES.md](assets/SOURCES.md) |
 | `assets/textures`, `assets/skies` | Poly Haven, ambientCG | CC0 1.0 | [assets/SOURCES.md](assets/SOURCES.md) |
 | `assets/models` | Poly Pizza (Quaternius, Kenney, Kay Lousberg and others), Grab3D, Mint | CC0 1.0 | [assets/SOURCES.md](assets/SOURCES.md) |
-| `assets/models` (some) | Made by this project: `assets/models/ours/build.js` | All rights reserved | |
+| `assets/models` (some) | Made by this project: `assets/models/ours/build.js` | [LICENSE](LICENSE) | |
 | `assets/vfx/sprites/kenney` | Kenney Particle Pack | CC0 1.0 | [License text](assets/licenses/kenney-particle-pack-LICENSE.txt) |
-| `assets/vfx` (the rest) | Made by this project | All rights reserved | |
+| `assets/vfx` (the rest) | Made by this project | [LICENSE](LICENSE) | |
 | `models/candidates/kaykit-adventurers` | [KayKit Adventurers 2.0](https://kaylousberg.itch.io/kaykit-adventurers) by Kay Lousberg | CC0 1.0 | [models/SOURCES.md](models/SOURCES.md) |
-| `models/places`, `art3d/places` | Made by this project | All rights reserved | |
-| `engine`, `engine3d`, `montage`, `tools` | Made by this project; the sounds in `montage/sound` are generated in code | All rights reserved | |
+| `models/places`, `art3d/places` | Made by this project | [LICENSE](LICENSE) | |
+| `engine`, `engine3d`, `montage`, `tools` | Made by this project; the sounds in `montage/sound` are generated in code | [LICENSE](LICENSE) | |
 
 The bone layout in `engine3d/rig_medium.js` comes from KayKit (CC0).
 
