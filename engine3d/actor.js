@@ -9,17 +9,28 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { material } from './look.js';
 import { drape } from './drape.js';
 import { makeFace } from './face.js';
+import { lie, usualComb } from './flow.js';
+import { fuzz } from './fuzz.js';
+import { plain as allSmooth } from './grain.js';
 import { cast, slope } from './sculpt.js';
 import { KNEEL } from './skeleton.js';
+import { sways } from './sway.js';
 
 const loader = new GLTFLoader();
 const plain = (name) => name.replace(/[[\].:/]/g, '');
 const V = (a) => (a.isVector3 ? a.clone() : new THREE.Vector3(...a));
 
-export async function actor(name, { rim, variant } = {}) {
+// What the materials are made of when a cast file says nothing else: see grain.js.
+const GRAIN = { cloth: { kind: 'weave' }, felt: { kind: 'felt' }, knit: { kind: 'felt', size: 0.0042, tone: 0.45 }, hair: { kind: 'strands' }, beard: { kind: 'strands', size: 0.005, tone: 0.7, locks: 0.55 }, fur: { kind: 'fur' }, skin: { kind: 'skin' } };
+const SMOOTH = /sole|^bag$/; // leather and rubber underfoot, the inside of a mouth
+const partOf = (name) => name.replace(/_\d+$/, ''); // a part that shares its name with a bone is loaded as head_1
+
+// smooth: without the grain of its materials, to compare.
+export async function actor(name, { rim, variant, smooth = allSmooth } = {}) {
   const module = await import(`/art3d/cast/${name}.js`);
   const stance = variant ?? module.VARIANTS?.[0];
   const info = module.default({ rigOnly: true, variant: stance });
+  const feathered = info.rig.index['wing.l'] !== undefined; // the felt of birds stands for feathers, not for wool
   const file = module.VARIANTS && stance !== module.VARIANTS[0] ? `${name}-${stance}` : name;
   const gltf = await loader.loadAsync(`/models/cast/${file}.glb`);
   const root = new THREE.Group();
@@ -37,7 +48,15 @@ export async function actor(name, { rim, variant } = {}) {
     object.castShadow = true;
     object.receiveShadow = true;
     const kind = object.material.name;
-    object.material = material(kind, rim, module.MATERIALS?.[object.name] ?? module.MATERIALS?.[kind] ?? {});
+    const own = module.MATERIALS?.[partOf(object.name)] ?? module.MATERIALS?.[kind] ?? {};
+    const grain = own.grain === undefined ? (SMOOTH.test(partOf(object.name)) || feathered ? null : GRAIN[kind]) : own.grain && { ...(GRAIN[kind]?.kind === (own.grain.kind ?? GRAIN[kind]?.kind) ? GRAIN[kind] : {}), ...own.grain };
+    const draped = Object.keys(module.DRAPE?.parts ?? {}).some((n) => plain(n) === object.name);
+    if (grain && !smooth) {
+      // Hair needs to know which way it lies; cloth that is laid on a knee keeps its threads where they were.
+      if (['strands', 'fur'].includes(grain.kind)) lie(object.geometry, module.COMB?.(partOf(object.name), info, stance) ?? usualComb(partOf(object.name), info), grain.lie);
+      if (draped) object.geometry.setAttribute('restAt', object.geometry.attributes.position.clone());
+    }
+    object.material = material(kind, rim, { ...own, grain: smooth ? null : grain && { ...grain, still: draped } });
     object.material.name = kind;
   });
   const bone = (n) => {
@@ -352,6 +371,17 @@ export async function actor(name, { rim, variant } = {}) {
   };
   if (module.accessories) module.accessories(api, { THREE, material, rim, variant: stance });
   if (module.DRAPE) drape(api, module.DRAPE); // cloth that no leg goes through
+  if (module.SWAY) sways(api, module.SWAY); // hair and cloth that come a little later
+  // Fur that stands off the body. off(): without it, for a drawn page.
+  api.fuzz = [];
+  if (module.FUR && !smooth) {
+    for (const [n, part] of Object.entries(parts)) {
+      if (part.material.name !== 'fur') continue;
+      const { coat, grain, ...more } = module.FUR;
+      api.fuzz.push(fuzz(part, rim, { ...more, coat: coat(partOf(n), info, stance) }, { ...(module.MATERIALS?.fur ?? {}), grain: GRAIN.fur }));
+    }
+  }
+  Object.defineProperty(root, 'actor', { value: api }); // so that a film finds its people (not in userData: that is copied and written as text)
   return api;
 }
 

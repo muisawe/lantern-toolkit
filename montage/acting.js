@@ -1,22 +1,37 @@
 // Small helpers that bring a posed character to life from the voice track.
 
 import { THREE } from '/engine3d/kit.js';
-import { visemes } from '/engine/lipsync.js';
+import { manner } from '/engine3d/manner.js';
+import { spread, steps } from './speech.js';
 
-// The mouth for every moment of a line: returns shape(t), t from the start of the line.
+// The mouth for every moment of a line: returns shape(t), t from the start of the line. Before and
+// after the line it is null, which leaves the pose's own mouth, and 'pause' where the voice waits.
+// Which sound comes when, and how loud it is, was heard in the recording (lips.json). Without
+// that file the sounds of each word are spread over its time.
+// A louder sound opens the mouth further, an unstressed one less: 'AI 1.1', 'E 0.8'.
+const LEAD = 0.04; // lips are there a moment before their sound, as in life
+const OPENS = new Set(['AI', 'E', 'O', 'L']);
+const wide = ({ mouth, weight, loud }) => {
+  const db = (loud - 1) * 30;
+  const k = (db > 0 ? 1 + db * 0.06 : 1 + db * 0.045) * (weight >= 3 || mouth === 'L' ? 1 : 0.86);
+  return Math.round(Math.min(1.2, Math.max(0.5, k)) * 10) / 10;
+};
 export function mouths(film, id) {
   const words = film.words[id];
   if (!words) return () => null; // not recorded yet: node montage/tools/words.mjs <film>
-  const steps = [];
-  words.forEach(({ word, from, to }, i) => {
-    const room = Math.max(1, Math.floor((to - from) * 12)); // no mouth shape shorter than two frames
-    const all = visemes(word);
-    const shapes = all.length <= room ? all : Array.from({ length: room }, (_, k) => all[Math.round((k * (all.length - 1)) / Math.max(1, room - 1))]);
-    const speech = Math.min(to - from, 0.1 + shapes.length * 0.14);
-    shapes.forEach((s, k) => steps.push([from + (speech * k) / shapes.length, s]));
-    if ((words[i + 1]?.from ?? Infinity) - (from + speech) > 0.07) steps.push([from + speech, null]);
-  });
-  return (t) => (t < 0 ? null : steps.findLast(([at]) => at <= t + 1e-6)?.[1] ?? null);
+  const till = words.at(-1).to;
+  const heard = film.lips?.[id];
+  const known = heard && Math.abs(heard.till - till) < 0.002; // or it belongs to an older recording
+  if (heard && !known) console.warn(`lips.json is older than words.json for ${id}: node montage/tools/lips.mjs <film>`);
+  const said = steps(known ? heard.sounds : spread(words), till).map((s) => (s.mouth === 'N' ? { ...s, mouth: 'E', wide: 0.6 } : { ...s, wide: OPENS.has(s.mouth) ? wide(s) : 1 }));
+  return (t) => {
+    const at = t + LEAD + 1e-6;
+    if (at < 0 || at > till) return null;
+    const s = said.findLast((p) => p.from <= at);
+    if (!s?.mouth) return 'pause';
+    const far = manner.quiet ? Math.min(1, s.wide) : s.wide; // in a sacred shot nobody raises his voice
+    return far === 1 ? s.mouth : `${s.mouth} ${far}`;
+  };
 }
 
 // Everything people do while they talk and listen, without writing a single key:
@@ -43,7 +58,8 @@ export function perform(film, s, who, ids = []) {
       c.head(drift(t, c.k) * 0.9 + nod, drift(t, c.k + 1) * 1.4 + yaw, 0);
       if (!c.a.face || c.name === 'cat') continue;
       const mouth = says.filter((l) => l.who === c.name && t >= l.from).at(-1);
-      c.a.face.set({ mouth: (mouth && t <= mouth.to + 0.05 && mouth.mouth(t - mouth.from)) || 'smile', look: [yaw / 32, 0.02 * drift(t, c.k + 2)], open: shut(t, c.blinks) ? 0 : 1 });
+      const shape = mouth && t <= mouth.to + 0.05 && mouth.mouth(t - mouth.from);
+      c.a.face.set({ mouth: shape && shape !== 'pause' ? shape : 'smile', look: [yaw / 32, 0.02 * drift(t, c.k + 2)], open: shut(t, c.blinks) ? 0 : 1 });
     }
   };
 }

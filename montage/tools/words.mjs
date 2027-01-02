@@ -1,5 +1,5 @@
 // Find when each word of a voice line is spoken.
-//   node montage/tools/words.mjs my-film        writes episodes/my-film/words.json
+//   node montage/tools/words.mjs my-film        writes episodes/my-film/words.json, and lips.json for the mouths
 //
 // A speaker pauses at punctuation. The tool measures the pauses in the recording,
 // matches them to the punctuation in the text, and spreads the words between two
@@ -14,6 +14,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { ROOT } from '../../tools/serve.mjs';
 import { voicePath } from '../../tools/timing.mjs';
+import { writeLips } from './lips.mjs';
 
 const round = (x) => Math.round(x * 1000) / 1000;
 
@@ -114,4 +115,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(`${line.id}: ${words.length} words, ${matched} of ${marks} marks found in the recording`);
   }
   await writeFile(path.join(dir, 'words.json'), JSON.stringify(result, null, 1) + '\n');
+  await writeLips(ep);
 }

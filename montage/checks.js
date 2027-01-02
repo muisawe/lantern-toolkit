@@ -155,7 +155,7 @@ export function checkSheet(sheet, survey = []) {
     const near = hits.filter((x) => Math.abs(x.at - h.at) < 0.25);
     if (near.length > L.sound.together && near[0] === h) note('sound', `${near.map((x) => x.name).join(', ')} come together at ${at(h.at)}`);
   });
-  good('sound', `${hits.length} effects over ${new Set(beds.map((b) => b.name)).size} backgrounds`);
+  good('sound', `${hits.length} effects over ${new Set(beds.map((b) => b.name)).size} backgrounds, ${hits.filter((h) => h.side || h.pan).length} of them heard from where they are seen`);
 
   // The first time a prophet is named, the blessing is said with the name.
   const first = (sheet.lines ?? []).find((l) => /\bprophet\b/i.test(l.text));

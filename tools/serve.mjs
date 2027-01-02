@@ -56,7 +56,15 @@ export function startServer(port = 5173) {
         'content-type': TYPES[path.extname(file)] || 'application/octet-stream',
         'cache-control': 'no-store',
       });
-      res.end(await readFile(file));
+      let data = await readFile(file);
+      // A link (episodes/my-film/lines.json) that was carried to Windows by git, or by a Mac on a USB disk ("XSym"),
+      // is a small file that holds the way to the real one.
+      const link = path.extname(file) === '.json' && data.length < 1100 && data.toString('utf8').match(/^(?:XSym\n\d+\n\w+\n)?(\.\.?\/[\w./-]+\.json)\s*$/);
+      if (link) {
+        const real = path.resolve(path.dirname(file), link[1]);
+        if (real.startsWith(ROOT + path.sep)) data = await readFile(real);
+      }
+      res.end(data);
     } catch (error) {
       res.writeHead(500, { 'content-type': 'text/plain' }).end(String(error));
     }

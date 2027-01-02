@@ -23,6 +23,7 @@ import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { openFilm } from '../montage/tools/open.mjs';
 import { jumpWords, jumps, where } from './measure.mjs';
 import { ROOT } from './serve.mjs';
+import { borrow } from './turn.mjs';
 
 const DESK = path.join(os.tmpdir(), 'lantern-live');
 const args = process.argv.slice(2);
@@ -46,7 +47,7 @@ const serve = async (name, scale) => {
     film = null;
     await old?.close().catch(() => {});
     opened = Date.now();
-    film = await openFilm(name, { scale });
+    film = await openFilm(name, { scale, queue: false });
     await film.page.evaluate(async () => {
       window.T = await import('three');
       window.F = window.__film;
@@ -103,8 +104,8 @@ const serve = async (name, scale) => {
       const all = times.map((_, i) => i);
       await draw('a', all);
       await draw('b', all.toReversed());
-      const log = path.join(dir, 'psnr.txt');
-      const r = spawnSync('ffmpeg', ['-v', 'error', '-start_number', '0', '-i', path.join(dir, 'a%04d.png'), '-start_number', '0', '-i', path.join(dir, 'b%04d.png'), '-lavfi', `psnr=stats_file=${log}`, '-f', 'null', '-'], { encoding: 'utf8' });
+      const log = path.join(dir, 'psnr.txt'); // ffmpeg is started in that folder: the ":" of a Windows path would end the name inside a filter
+      const r = spawnSync('ffmpeg', ['-v', 'error', '-start_number', '0', '-i', path.join(dir, 'a%04d.png'), '-start_number', '0', '-i', path.join(dir, 'b%04d.png'), '-lavfi', 'psnr=stats_file=psnr.txt', '-f', 'null', '-'], { cwd: dir, encoding: 'utf8' });
       if (r.status) throw new Error(r.stderr);
       const off = readFileSync(log, 'utf8').trim().split('\n').map((l) => Number(l.match(/psnr_avg:(\S+)/)?.[1] === 'inf' ? 99 : l.match(/psnr_avg:(\S+)/)?.[1])).map((v, i) => [v, times[i]]).filter(([v]) => v < 42);
       if (off.length) { // the worst of it as a picture: forwards, backwards, and what differs
@@ -146,15 +147,26 @@ const serve = async (name, scale) => {
     if (film.errors.length) lines.push(`The page reported: ${[...new Set(film.errors)].join(' | ')}`);
     return lines.join('\n');
   };
+  // In the quiet hours every answer waits for its turn, and the film stays open meanwhile.
+  const inTurn = async (q) => {
+    const back = q.stop ? () => {} : await borrow();
+    try {
+      return await answer(q);
+    } finally {
+      back();
+    }
+  };
   let chain = Promise.resolve();
   const server = http.createServer((req, res) => {
     let body = '';
     req.on('data', (d) => (body += d));
     req.on('end', () => {
-      chain = chain.then(() => answer(JSON.parse(body))).then((x) => res.end(`${x}\n`), (e) => { res.statusCode = 500; res.end(`${e.message}\n`); });
+      chain = chain.then(() => inTurn(JSON.parse(body))).then((x) => res.end(`${x}\n`), (e) => { res.statusCode = 500; res.end(`${e.message}\n`); });
     });
   });
+  const back = await borrow();
   await open();
+  back();
   await new Promise((yes) => server.listen(0, '127.0.0.1', yes));
   writeFileSync(card, JSON.stringify({ film: name, port: server.address().port, pid: process.pid }));
   process.on('exit', () => rmSync(card, { force: true }));

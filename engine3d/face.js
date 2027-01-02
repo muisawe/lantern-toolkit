@@ -9,9 +9,10 @@
 //   open   0 closed … 1 open … 1.2 wide       squint  0 … 1 cheeks push the lower lid
 //   look   [x, y] from -1 to 1                 arc     curve of a closed eye: 1 happy, -1 asleep
 //   brow   { raise, tilt, arch }               tilt > 0 worried, tilt < 0 stern
-//   mouth  a shape name, smile and jaw move the cheeks and chin
+//   mouth  a shape name, smile and jaw move the cheeks and chin. 'AI 0.8': the same shape less far open
 
 import { THREE } from './kit.js';
+import { manner } from './manner.js';
 import { cast, slope } from './sculpt.js';
 
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -286,15 +287,17 @@ function drawEye(ctx, glow, style, s, side) {
 // ------------------------------------------------------------------ mouths
 // Drawn in a space where the resting mouth runs from x = -1 to 1, y up.
 const M = { w: 512, h: 512 };
+const LIP = 0.06;
 const LINE = '#7A3A2C';
 const INSIDE = '#6B1F26';
 const TONGUE = '#DB6E6C';
 const TEETH = '#FFFAF1';
 
-function mouthPen(ctx, style) {
+// wide: how far a speaking mouth opens, 1 as it is drawn. The upper lip stays, the lower one moves.
+function mouthPen(ctx, style, wide = 1) {
   const unit = M.w / 4.2;
   const X = (x) => M.w / 2 + x * unit;
-  const Y = (y) => M.h * 0.42 - y * unit;
+  const Y = (y) => M.h * 0.42 - (y > LIP ? y : LIP + (y - LIP) * wide) * unit;
   const path = (points, close) => {
     ctx.beginPath();
     ctx.moveTo(X(points[0][0]), Y(points[0][1]));
@@ -317,7 +320,8 @@ function mouthPen(ctx, style) {
       ctx.stroke();
     },
     // An open mouth: outline points, then teeth and tongue clipped inside it.
-    open(points, { teeth = 0.3, tongue = -0.7, bottom = 0, gap = style.gap } = {}) {
+    // tip: only the tip of the tongue, up behind the teeth, with the dark of the mouth on both sides.
+    open(points, { teeth = 0.3, tongue = -0.7, tip = 1, bottom = 0, gap = style.gap } = {}) {
       ctx.save();
       path(points, true);
       ctx.fillStyle = INSIDE;
@@ -331,7 +335,7 @@ function mouthPen(ctx, style) {
       if (tongue !== null) {
         ctx.fillStyle = TONGUE;
         ctx.beginPath();
-        ctx.ellipse(X(0), Y(tongue - 0.42), unit * 0.74, unit * 0.56, 0, 0, Math.PI * 2);
+        ctx.ellipse(X(0), Y(tongue - 0.42), unit * 0.74 * tip, unit * 0.56, 0, 0, Math.PI * 2);
         ctx.fill();
         ctx.fillStyle = 'rgba(160,50,58,0.35)';
         ctx.beginPath();
@@ -410,7 +414,7 @@ export const MOUTHS = {
     p.open([[-0.72, 0.1], [0, 0.18, 0.72, 0.1], [0.6, -0.34, 0, -0.36], [-0.6, -0.34, -0.72, 0.1]], { teeth: 0.5, tongue: null });
     p.line([[-0.5, -0.4], [0, -0.52, 0.5, -0.4]], 0.7);
   },
-  L: (p) => p.open([[-0.84, 0.14], [0, 0.22, 0.84, 0.14], [0.78, -0.82, 0, -0.86], [-0.78, -0.82, -0.84, 0.14]], { teeth: 0.12, tongue: -0.04 }),
+  L: (p) => p.open([[-0.88, 0.14], [0, 0.18, 0.88, 0.14], [0.8, -0.7, 0, -0.74], [-0.8, -0.7, -0.88, 0.14]], { teeth: 0.24, tongue: -0.26, tip: 0.5 }),
 };
 
 // Which cheeks and jaw each mouth asks for.
@@ -448,7 +452,7 @@ export const EXPRESSIONS = {
 // }
 export function makeFace(setup, materials) {
   const group = new THREE.Group();
-  const state = { open: 1, squint: 0, lid: 0, arc: -0.6, look: [0, 0], iris: 1, pupil: 1, mouth: 'rest', brow: { raise: 0, tilt: 0, arch: 0, uneven: 0 }, smile: 0, jaw: 0 };
+  const state = { open: 1, squint: 0, lid: 0, arc: -0.6, look: [0, 0], iris: 1, pupil: 1, mouth: 'rest', wide: 1, brow: { raise: 0, tilt: 0, arch: 0, uneven: 0 }, smile: 0, jaw: 0 };
 
   const eyes = [1, -1].map((side) => {
     const map = drawing(EYE_PX, EYE_PX);
@@ -588,14 +592,14 @@ export function makeFace(setup, materials) {
         eye.glow.texture.needsUpdate = true;
       }
     }
-    if (state.mouth !== drawnMouth) {
-      drawnMouth = state.mouth;
+    if (`${state.mouth} ${state.wide}` !== drawnMouth) {
+      drawnMouth = `${state.mouth} ${state.wide}`;
       const { ctx, texture } = mouth.map;
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, M.w, M.h);
       const draw = (setup.mouth.shapes && setup.mouth.shapes[state.mouth]) || MOUTHS[state.mouth];
       if (!draw) throw new Error(`Unknown mouth "${state.mouth}"`);
-      draw(mouthPen(ctx, setup.mouth));
+      draw(mouthPen(ctx, setup.mouth, state.wide));
       texture.needsUpdate = true;
     }
     const browKey = `${laid}|${JSON.stringify(state.brow)}`;
@@ -613,13 +617,19 @@ export function makeFace(setup, materials) {
       const { brow, ...rest } = changes;
       Object.assign(state, rest);
       if (brow) state.brow = { ...state.brow, ...brow };
-      if (changes.mouth && MOVE[changes.mouth]) {
-        if (changes.smile === undefined) state.smile = MOVE[changes.mouth][0];
-        if (changes.jaw === undefined) state.jaw = MOVE[changes.mouth][1];
+      if (changes.mouth) {
+        const [shape, wide] = changes.mouth.split(' ');
+        state.mouth = shape === 'pause' ? 'rest' : shape;
+        state.wide = wide ? Number(wide) : 1;
+      }
+      if (changes.mouth && MOVE[state.mouth]) {
+        if (changes.smile === undefined) state.smile = MOVE[state.mouth][0];
+        if (changes.jaw === undefined) state.jaw = MOVE[state.mouth][1] * state.wide;
       } else if (changes.mouth) {
         if (changes.smile === undefined) state.smile = 0;
         if (changes.jaw === undefined) state.jaw = 0;
       }
+      if (manner.sketch) return face;
       refresh();
       if (face.onChange) face.onChange(state);
       return face;

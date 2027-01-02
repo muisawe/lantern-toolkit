@@ -11,9 +11,11 @@
 // Nothing here keeps time by itself: the same t always gives the same picture.
 
 import { THREE } from '/engine3d/kit.js';
+import { fine } from '/engine3d/picture.js';
 import { TRANSITIONS } from './transitions/index.js';
 import { PAGE } from './page.js';
 
+const smear = Number(new URLSearchParams(globalThis.location?.search ?? '').get('smear')) || 0;
 const FLAT = 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4( position.xy, 0.0, 1.0 ); }';
 
 export class Projector {
@@ -77,13 +79,19 @@ export class Projector {
   }
 
   raw(shot, t = 0) {
-    if (shot.update) shot.update(t);
-    shot.scene.updateMatrixWorld(true);
-    shot.camera.updateMatrixWorld(true);
-    this.renderer.setRenderTarget(null);
-    this.renderer.toneMappingExposure = shot.exposure ?? 1;
-    if (shot.draw) shot.draw(this);
-    else this.renderer.render(shot.scene, shot.camera);
+    // While the shutter is open things go on moving. The drawings a picture is gathered from are then taken
+    // one after the other in that time, and what moves fast leaves a soft trace. Only on request
+    // (?smear=0.5, half the time of a picture), and never in the story world: a drawing has no shutter.
+    const of = smear && shot.draw && !shot.twos ? fine : 1;
+    for (let i = 0; i < of; i++) {
+      if (shot.update) shot.update(t, of > 1 ? (((i + 0.5) / of - 0.5) * smear) / 24 : 0);
+      shot.scene.updateMatrixWorld(true);
+      shot.camera.updateMatrixWorld(true);
+      this.renderer.setRenderTarget(null);
+      this.renderer.toneMappingExposure = shot.exposure ?? 1;
+      if (shot.draw) shot.draw(of > 1 ? { width: this.width, height: this.height, part: i, of } : this);
+      else this.renderer.render(shot.scene, shot.camera);
+    }
   }
 
   keep(slot) {

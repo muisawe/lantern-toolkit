@@ -50,6 +50,19 @@ export const LIMITS = {
     bedUnderVoice: -6,
     together: 2, // effects heard at the same moment
     beds: 2, // backgrounds of one place
+    side: 0.5, // how far to one side a thing at the edge of the picture is heard (1: in one ear only); ours
+    echoOfVoice: -5, // a voice wakes the room this much less than a thing does, so that every word stays clear; ours
+    clean: { // of spoken lines, montage/sound/clean.mjs; ours
+      fadeIn: 0.004, // seconds
+      fadeOut: 0.008,
+      rumble: 70, // everything below goes; the lowest voices begin near 85
+      sFrom: 5000, // the upper part that an s lives in
+      sAbove: -11, // dB against the speech: more than that is sharp
+      sMost: 5, // it steps back by no more
+      hissBelow: -28, // dB against the speech: what is louder is no noise but a line without a pause
+      hissAbove: -62, // what is quieter nobody hears
+      hissMost: 8,
+    },
   },
   light: {
     // Two opposite changes of light, over a quarter of the picture, closer than this,
@@ -76,6 +89,22 @@ export const JOINS = {
 
 // What one shot can hand to the next. Every join names one: hand: 'shape: ...'
 export const HANDS = ['light', 'look', 'shape', 'sound', 'word', 'move'];
+
+// How a place answers a sound (montage/sound/room.mjs). level: all its answers together, dB against the
+// sound itself. long: seconds until they have died away. near: when the nearest walls answer. soft: what
+// is higher its walls swallow. Under an open sky nothing answers. Ours, to be judged by ear.
+export const PLACES = {
+  courtyard: { level: -14, long: 0.5, near: [0.011, 0.038], soft: 4200 }, // four walls of clay and no roof
+  well: { level: -7, long: 1.25, near: [0.004, 0.022], soft: 4600 }, // a shaft of stone with water in it
+  burrow: { level: -9, long: 0.2, near: [0.002, 0.009], soft: 2600 }, // earth all round, very near
+};
+
+// The breath of light between two worlds belongs to neither, so no place answers it.
+export const BETWEEN = ['cross', 'gather'];
+
+// Words that are said without any echo, and with nothing added to what sounds beside them: the teller says them in
+// his own plain voice. Names of prophets and angels are in NAMED below.
+export const PLAIN = /\b(allah|qur['’]?an|lord)\b|ﷺ/i;
 
 // Sounds a person makes by being there. Never in a story shot that carries `sacred: '...'`:
 // by ear alone they would say that a prophet, an angel or a jinni is moving about.

@@ -7,6 +7,8 @@
 // whole place changes with it.
 
 import { THREE, painted, rng } from './kit.js';
+import { FOLDS, withFolds } from './folds.js';
+import { IN_WAY, LAMP, shadedLights } from './lampshade.js';
 import { tone } from './paint.js';
 
 // ------------------------------------------------------------------ what all surfaces share
@@ -68,6 +70,7 @@ function leafShadows() {
 
 const COMMON = `
 	varying vec3 vWorld;
+	${IN_WAY}
 	uniform sampler2D uNoise, uLeafMap;
 	uniform float uTime, uPool, uPoolReach, uLeaves, uHaze;
 	uniform vec3 uPoolAt, uPoolColor, uShade, uHazeColor;
@@ -89,7 +92,7 @@ const POOL = `
 		float far = length( vWorld - uPoolAt );
 		float pool = exp( - far * far / uPoolReach );
 		float band = smoothstep( 0.05, 0.5, pool ) * 0.6 + smoothstep( 0.45, 0.9, pool ) * 0.4;
-		outgoingLight += uPoolColor * band * ( 0.3 + 0.7 * diffuseColor.rgb ) * 0.55 * uPool;
+		outgoingLight += uPoolColor * band * ( 0.3 + 0.7 * diffuseColor.rgb ) * 0.55 * uPool * inWay( vWorld - lampAt.xyz );
 	}`;
 
 // name must be unique for each different code. code sees diffuseColor and vWorld.
@@ -97,13 +100,14 @@ export function surface(air, name, code, { vertexColors = false, roughness = 0.9
   const material = new THREE.MeshStandardMaterial({ color: '#FFFFFF', roughness, vertexColors, map });
   if (side) material.side = side;
   material.onBeforeCompile = (shader) => {
-    Object.assign(shader.uniforms, air.uniforms);
+    Object.assign(shader.uniforms, air.uniforms, LAMP, FOLDS);
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', '#include <common>\nvarying vec3 vWorld;')
       .replace('#include <begin_vertex>', '#include <begin_vertex>\nvWorld = ( modelMatrix * vec4( transformed, 1.0 ) ).xyz;');
-    shader.fragmentShader = shader.fragmentShader
+    shader.fragmentShader = withFolds(shader.fragmentShader)
       .replace('#include <common>', `#include <common>\n${COMMON}`)
       .replace('#include <color_fragment>', `#include <color_fragment>\n{\n${code}\n}`)
+      .replace('#include <lights_fragment_begin>', shadedLights('vWorld - lampAt.xyz'))
       .replace('#include <opaque_fragment>', `${POOL}\n#include <opaque_fragment>`);
   };
   material.customProgramCacheKey = () => `surface-${name}`;

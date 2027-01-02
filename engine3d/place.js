@@ -14,6 +14,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { actor } from './actor.js';
 import { contactShadow, material, rimLight, surroundings } from './look.js';
 import { Picture } from './picture.js';
+import { skyOf } from './sky.js';
 import { Air, sculpted } from './surface.js';
 import { handLantern } from '/art3d/props3d.js';
 import { sun as sunDisc } from '/montage/places/sun.js';
@@ -46,11 +47,11 @@ export const LIGHTS = {
   day: {
     sky: [[0, '#6FB1D8'], [0.28, '#9ED0E4'], [0.46, '#EFE6C8'], [0.6, '#F7E9C6'], [1, '#F7E9C6']],
     sunDisc: [0.74, 0.15, 60], clouds: true, skyLight: 1,
-    dome: ['#CFE6F2', '#E2BE84', 1.0],
-    sun: ['#FFE6B8', 2.3, [-3.2, 6.2, -2.5]],
-    key: ['#FFF6E6', 1.3, [-2.2, 3.6, 6]],
-    fill: ['#EAF3FF', 0.5, [2.6, 1, 6]],
-    room: { sky: '#BFE0F0', horizon: '#F7E9C6', ground: '#C9A57A', windows: [[-3, 4, 4, 3, 5, '#FFF4E2'], [4, 4, -3, 2.4, 4, '#DCE8FF']] }, roomLight: 0.7,
+    dome: ['#C4DFF2', '#E2BE84', 0.72],
+    sun: ['#FFE2AE', 3.3, [-3.2, 6.2, -2.5]],
+    key: ['#FFF3DE', 1.75, [-2.6, 3.6, 5.6]],
+    fill: ['#DCEBFF', 0.42, [2.6, 1, 6]],
+    room: { sky: '#BFE0F0', horizon: '#F7E9C6', ground: '#C9A57A', windows: [[-3, 4, 4, 3, 5, '#FFF4E2'], [4, 4, -3, 2.4, 4, '#DCE8FF']] }, roomLight: 0.55,
     rim: { color: '#FFF1D0', strength: 0.55, from: [-0.5, 0.6, -0.5] },
     haze: ['#E9D9B6', 9, 38], far: [['#B9B49A', '#E2D2AE'], ['#C3C6B4', '#E8DDBD'], ['#CFD6CC', '#EEE3C6']],
     exposure: 1.0, picture: { castColour: 1.02, castLight: 1.04, setLight: 0.97, setColour: 0.92, glow: 0 },
@@ -173,11 +174,10 @@ export class Place {
 
   sky() {
     const L = this.light;
-    const map = painted(540, 960, (c, w, h) => {
-      const g = c.createLinearGradient(0, 0, 0, h);
-      for (const [at, color] of L.sky) g.addColorStop(at, color);
-      c.fillStyle = g;
-      c.fillRect(0, 0, w, h);
+    const K = 2; // drawn on a sheet of 540 x 960, twice as fine
+    const things = painted(540 * K, 960 * K, (c) => {
+      const [w, h] = [540, 960];
+      c.scale(K, K);
       const random = rng(11);
       const [high, low] = L.starsAt ?? [0, 0.42];
       for (let i = 0; i < (L.stars ?? 0); i++) {
@@ -195,8 +195,9 @@ export class Place {
         c.fillRect(x - r * 3, y - r * 3, r * 6, r * 6);
         // A clean crescent: the disc less another disc.
         const m = document.createElement('canvas');
-        m.width = m.height = r * 4;
+        m.width = m.height = r * 4 * K;
         const d = m.getContext('2d');
+        d.scale(K, K);
         d.fillStyle = '#FFF2CC';
         d.beginPath();
         d.arc(r * 2, r * 2, r, 0, 6.29);
@@ -205,7 +206,7 @@ export class Place {
         d.beginPath();
         d.arc(r * 2 + r * 0.46, r * 2 - r * 0.22, r * 0.87, 0, 6.29);
         d.fill();
-        c.drawImage(m, x - r * 2, y - r * 2);
+        c.drawImage(m, x - r * 2, y - r * 2, r * 4, r * 4);
       }
       if (L.sunDisc) {
         const [x, y, r] = [L.sunDisc[0] * w, L.sunDisc[1] * h, L.sunDisc[2]];
@@ -223,7 +224,7 @@ export class Place {
         }
       }
     });
-    return map;
+    return skyOf(this.renderer, L.sky, things);
   }
 
   // ---------------------------------------------------------------- building
@@ -430,6 +431,7 @@ export class Place {
   async person(name, pose, { at = [0, 0, 0], turn = 0, variant, as = name, cushion = true } = {}) {
     const a = await actor(name, { rim: this.rim, variant });
     a.onSeat = !cushion;
+    if (this.world === 'story') for (const o of a.fuzz) o.removeFromParent(); // a drawing shows fur by its strokes
     a.root.scale.setScalar(scaleOf(name));
     a.root.position.set(...at);
     a.root.rotation.y = rad(turn);
@@ -540,12 +542,12 @@ export class Place {
         this.lamp?.set(1);
         for (const [face, state] of faces) face.set(structuredClone(state));
       },
-      draw: (p) => this.draw(camera, { width: p?.width, height: p?.height, focus: view.focus, settings: view.picture }),
+      draw: (p) => this.draw(camera, { width: p?.width, height: p?.height, focus: view.focus, settings: view.picture, part: p?.part, of: p?.of }),
       ...more,
     };
   }
 
-  draw(camera, { width = 1080, height = 1920, plain = false, focus = null, settings = {} } = {}) {
+  draw(camera, { width = 1080, height = 1920, plain = false, focus = null, settings = {}, part, of } = {}) {
     if (!rooms.has(this.renderer)) rooms.set(this.renderer, new Picture(this.renderer, width, height));
     this.picture = rooms.get(this.renderer);
     this.scene.updateMatrixWorld(true);
@@ -555,8 +557,11 @@ export class Place {
       cast: this.cast,
       ground: [this.marks.plane],
       glow: this.glow,
+      lamp: this.lamp ? { light: this.lamp.glow, cast: this.cast.filter((o) => o !== this.lamp.body && o.name !== 'table' && o.visible) } : null,
       plain,
-      settings: { focus: camera.position.distanceTo(middle), from: 0.9, to: 3.6, setColour: 0.84, ...this.light.picture, ...(this.glow.length ? {} : { glow: 0 }), ...settings },
+      part,
+      of,
+      settings: { focus: camera.position.distanceTo(middle), from: 0.9, to: 3.6, setColour: 0.84, touch: this.world === 'story' ? 0.34 : 0.66, ...this.light.picture, ...(this.glow.length ? {} : { glow: 0 }), ...settings },
     });
   }
 }

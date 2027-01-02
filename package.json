@@ -3,13 +3,17 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Code-based 2.5D animation pipeline for the Lantern shorts (GSAP + SVG).",
+  "description": "Code-based 3D animation pipeline (three.js, GSAP and SVG), edited from a cut sheet.",
   "scripts": {
     "preview": "node tools/serve.mjs",
     "vo:scratch": "node tools/scratch_vo.mjs",
     "timing": "node tools/timing.mjs",
-    "stills": "node tools/render.mjs --stills",
-    "render": "node tools/render.mjs"
+    "ready": "node tools/ready.mjs",
+    "check": "node montage/tools/check.mjs",
+    "stills": "node montage/tools/stills.mjs",
+    "sound": "node montage/tools/sound.mjs",
+    "render": "node montage/tools/render.mjs",
+    "test": "node tools/test_system.mjs"
   },
   "dependencies": {
     "@fontsource/nunito": "^6.0.1",

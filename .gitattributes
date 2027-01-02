@@ -1,0 +1,2 @@
+# Files stay the same to the last byte on every computer: Windows would otherwise change the end of every line.
+* -text

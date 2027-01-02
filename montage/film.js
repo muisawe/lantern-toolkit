@@ -33,9 +33,16 @@
 //   s.at('l02')            when the line starts       s.end('l02')   when it ends
 //   s.on('l02', 'lantern') when that word is spoken   s.len          length of the shot
 //   s.sound('latch', t)    a sound at that moment
+//   s.sound('paw', t, { of: cat.face.group })   and from the side where that thing is seen. Also a point
+//          [x, y, z], a list of things (the middle of those in the picture), or a function that gives one
+//
+// echo     the place that answers the sounds of this shot, one of PLACES in rules.js: 'well'. At home it is
+//          the courtyard by itself, and in the story nothing, for that is told under an open sky.
 
 import gsap from 'gsap';
 import { THREE } from '/engine3d/kit.js';
+import { manner } from '/engine3d/manner.js';
+import { follow, settle } from '/engine3d/sway.js';
 import { Stage } from '/engine/stage.js';
 import { Projector } from './projector.js';
 import { Captions, bare } from './captions.js';
@@ -47,13 +54,14 @@ const frame = (t) => Math.round(t * FPS) / FPS;
 const plain = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 export class Film {
-  constructor({ gl, svg, lines, timing = {}, words = {}, width = 1080, height = 1920, captions = {} }) {
+  constructor({ gl, svg, lines, timing = {}, words = {}, lips = {}, width = 1080, height = 1920, captions = {} }) {
     this.projector = new Projector(gl, { width, height });
     this.overlay = new Stage(svg, { background: null });
     this.captions = new Captions(this.overlay, captions);
     this.lines = new Map(lines.map((l) => [l.id, l]));
     this.timing = timing;
     this.words = words;
+    this.lips = lips; // where each sound falls, for the mouths: montage/tools/lips.mjs
     this.items = [];
     this.master = gsap.timeline({ paused: true });
     this.sounds = [];
@@ -207,10 +215,36 @@ export class Film {
   pose(s, t) {
     // On twos: the figures change 12 times a second, the camera stays smooth.
     const held = s.twos ? Math.floor(t * 12 + 1e-4) / 12 : t;
-    s.reset?.();
-    s.tl.time(Math.min(s.tl.duration(), Math.max(0, held)));
-    if (s.update) s.update(held, s);
+    const follows = this.trail(s); // before the pose: it goes through the whole shot once
+    this.act(s, held);
+    follows(held);
     place(s.camera, s.move ?? (s.move = still(s.view)), s.len ? t / s.len : 0);
+  }
+
+  act(s, t) {
+    manner.quiet = !!s.sacred; // nobody adds a movement of their own there
+    s.reset?.();
+    s.tl.time(Math.min(s.tl.duration(), Math.max(0, t)));
+    if (s.update) s.update(t, s);
+  }
+
+  // Loose hair and cloth come after the body (engine3d/sway.js). Their way through the whole
+  // shot is worked out when the shot is first seen, so any moment can be shown first.
+  trail(s) {
+    if (s.follows) return s.follows;
+    const actors = new Set(Object.values(s.who ?? {}));
+    s.scene.traverse((o) => o.actor && actors.add(o.actor));
+    const loose = [...actors].filter((a) => a.sways);
+    if (s.sacred || !loose.length) s.follows = () => settle(loose);
+    else {
+      manner.sketch = true; // faces are not drawn while nobody looks
+      try {
+        s.follows = follow(loose, s.out - s.start, s.twos ? 1 / 12 : 1 / 24, (t) => this.act(s, t));
+      } finally {
+        manner.sketch = false;
+      }
+    }
+    return s.follows;
   }
 
   seek(time) {
@@ -223,8 +257,8 @@ export class Film {
     let dress = null;
     const view = (s) => ({
       ...s,
-      update: () => {
-        this.pose(s, t - s.start);
+      update: (_, shift = 0) => {
+        this.pose(s, t - s.start + shift);
         dress?.();
       },
     });
@@ -289,6 +323,37 @@ export class Film {
     });
   }
 
+  // From which side every effect is heard: for each of this.sounds its way over the picture, as
+  // [seconds from its start, -1 (left edge) to 1 (right edge)], or null. Nothing is drawn for it.
+  // lengths: how long each of them sounds
+  sides(lengths = [], step = 0.2) {
+    const v = new THREE.Vector3();
+    return this.sounds.map((x, i) => {
+      const s = x.of && this.items.find((o) => o.id === x.shot);
+      if (!s) return null;
+      const way = [];
+      const end = Math.max(x.at, Math.min(x.at + (lengths[i] ?? 3), s.out));
+      for (let t = x.at; t < end + step; t += step) {
+        this.pose(s, Math.min(s.out, Math.max(s.start, t)) - s.start);
+        s.scene.updateMatrixWorld(true);
+        s.camera.updateMatrixWorld(true);
+        const given = typeof x.of === 'function' ? x.of() : x.of;
+        const seen = (Array.isArray(given) && typeof given[0] !== 'number' ? given : [given]).map((thing) => {
+          if (thing.isObject3D) thing.getWorldPosition(v);
+          else if (thing.isVector3) v.copy(thing);
+          else v.set(...thing);
+          v.project(s.camera);
+          return [v.x, v.z < 1 && Math.abs(v.x) <= 1 && Math.abs(v.y) <= 1];
+        });
+        const inside = seen.filter(([, here]) => here);
+        const of = inside.length ? inside : seen;
+        const side = of.reduce((a, [p]) => a + p, 0) / Math.max(1, of.length);
+        way.push([+(t - x.at).toFixed(3), +Math.min(1, Math.max(-1, side)).toFixed(3)]);
+      }
+      return way;
+    });
+  }
+
   // Everything the checker and the mixer need to know, as plain data.
   sheet() {
     return {
@@ -301,11 +366,12 @@ export class Film {
         page: !!s.page,
         twos: !!s.twos,
         sacred: s.sacred ?? null,
+        echo: s.echo !== undefined ? s.echo : s.world === 'home' ? 'courtyard' : null,
         why: s.why ?? null,
         join: s.join ? { kind: s.join.kind, for: s.join.for, back: !!s.join.back, hand: s.join.hand ?? null, why: s.join.why ?? null } : null,
       })),
       cues: this.cues,
-      sounds: this.sounds,
+      sounds: this.sounds.map(({ of, ...x }) => (of ? { ...x, side: true } : x)), // where it comes from: sides()
       captions: this.captions.report,
       words: this.cues.flatMap((c) => (this.words[c.id] ?? []).map((w) => ({ id: c.id, word: w.word, from: c.start + w.from, to: c.start + w.to }))),
       lines: this.cues.map((c) => ({ id: c.id, text: bare(this.lines.get(c.id).text), speaker: this.lines.get(c.id).speaker ?? null })),

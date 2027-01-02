@@ -5,6 +5,8 @@
 //
 // A pose changed for one shot only goes in the list with a name of its own:
 //   { as: 'reach', from: 'tell', adjust: (a) => a.reach('r', [...]) }
+// A hand that lies on something keeps its place while the body moves. What it lies on is found by
+// itself when it is the body or a thing in the pose; a table of the set has to be said: rests: 'lr'.
 //
 //   const step = await walker(actor, { swing: 0.6 });
 //   step.show(t);                               a moment of the walk, in place
@@ -22,88 +24,13 @@
 
 import { THREE } from './kit.js';
 import { clip } from './actor.js';
-import { posesOf, strike } from '/art3d/poses.js';
+
+export { moves } from './moves.js'; // how a body gets from one pose to another
 
 const smooth = (x) => {
   const u = Math.min(1, Math.max(0, x));
   return u * u * u * (u * (6 * u - 15) + 10);
 };
-
-// What an actor looks like at this moment: bones, clothes, face, things in hand.
-function record(a) {
-  const bones = {};
-  a.root.traverse((o) => {
-    if (o.isBone) bones[o.uuid] = [o, o.position.clone(), o.quaternion.clone()];
-  });
-  return {
-    bones: Object.values(bones),
-    parts: Object.values(a.parts).map((p) => [p, p.visible]),
-    face: a.face ? structuredClone(a.face.state) : null,
-    cut: ['seated', 'kneeling'].find((c) => Object.entries(a.parts).some(([n, p]) => n.endsWith(`-${c}`) && p.visible)) ?? 'standing', // which cut of its clothes
-    added: a.added ?? [],
-  };
-}
-
-const between = (p, q, k) => (typeof p === 'number' && typeof q === 'number' ? p + (q - p) * k : Array.isArray(p) && Array.isArray(q) && p.length === q.length ? p.map((v, i) => between(v, q[i], k)) : k < 0.5 ? p : q);
-
-// Things a pose brings along only until there is a real one (stoneRing in props3d.js)
-// carry userData.standIn. On a set they are left out.
-export async function moves(a, { rim, standIns = false }, names) {
-  const book = await posesOf(a.name);
-  const poses = {};
-  // Everything this person ever holds, whichever helper put it there: one person can act
-  // in many shots, and only what the pose of this moment holds may be seen.
-  const things = (a.things ??= new Set());
-  for (const entry of new Set(names)) {
-    const { as: name, from, adjust } = typeof entry === 'string' ? { as: entry, from: entry } : entry;
-    if (book[from]?.variant && book[from].variant !== a.variant && a.module.VARIANTS?.length > 1) throw new Error(`${a.name}'s pose "${from}" uses its body "${book[from].variant}": load that body for it`);
-    await strike(a, from, { rim });
-    adjust?.(a);
-    if (!standIns) {
-      for (const o of a.added) if (o.userData.standIn) o.removeFromParent();
-      a.added = a.added.filter((o) => !o.userData.standIn);
-    }
-    // Keep what this pose holds; strike() would take it away at the next pose.
-    poses[name] = record(a);
-    for (const o of a.added) things.add(o);
-    a.added = [];
-  }
-  const api = {
-    poses,
-    // Between two poses, k from 0 to 1. A little lead for the head and a little
-    // delay for the hands, as in life.
-    blend(from, to, k, { lead = 0.12 } = {}) {
-      const [p, q] = [poses[from], poses[to]];
-      if (!p || !q) throw new Error(`${a.name}: ask for "${!p ? from : to}" in moves() first`);
-      if (p.cut !== q.cut && k > 0 && k < 1) throw new Error(`${a.name}: "${from}" and "${to}" wear different cuts of the same clothes (${p.cut} and ${q.cut}). Cut between them.`);
-      p.bones.forEach(([bone, at, turn], i) => {
-        const [, at2, turn2] = q.bones[i];
-        const early = /^(head|neck|hips|spine)/.test(bone.name) ? lead : /^(hand|wrist|lowerarm)/.test(bone.name) ? -lead : 0;
-        const u = smooth(k * (1 + 2 * lead) - lead + early);
-        bone.position.lerpVectors(at, at2, u);
-        bone.quaternion.slerpQuaternions(turn, turn2, u);
-      });
-      const half = k < 0.5 ? p : q;
-      for (const [part, on] of half.parts) part.visible = on;
-      for (const o of things) o.visible = half.added.includes(o);
-      if (a.face) {
-        const u = smooth(k);
-        a.face.set(Object.fromEntries(Object.keys(q.face).map((key) => [key, between(p.face[key], q.face[key], u)])));
-      }
-      return api;
-    },
-    // plan: [[seconds, pose], ...]. Each pose is reached at its time, after a move
-    // of `take` seconds, and held until the next one begins. A move never starts before
-    // the one before it has ended: where the times are closer than `take`, it is quicker.
-    show(plan, t, { take = 0.7 } = {}) {
-      const starts = (n) => Math.max(plan[n][0] - take, n ? plan[n - 1][0] : -Infinity);
-      const i = plan.findLastIndex((_, n) => starts(n) <= t);
-      if (i <= 0) return api.blend(plan[0][1], plan[0][1], 1);
-      return api.blend(plan[i - 1][1], plan[i][1], Math.min(1, (t - starts(i)) / Math.max(1e-6, plan[i][0] - starts(i))));
-    },
-  };
-  return api;
-}
 
 // A walk made from a KayKit clip, fitted to this body and its clothes.
 //   swing   0 to 1: how far the arms go
@@ -118,6 +45,7 @@ export async function walker(a, { name = 'Walking_A', file = 'MovementBasic', sw
   a.hands({ l: 'relaxed', r: 'relaxed' });
   const dressed = Object.values(a.parts).map((p) => [p, p.visible]); // standing clothes, both shoes on
   const pose = (t, stands = 0) => {
+    a.free = null; // the arms swing by themselves
     a.reset(); // nothing is left of the pose before
     for (const [part, on] of dressed) part.visible = on;
     for (const o of a.things ?? []) o.visible = false;
@@ -202,6 +130,7 @@ export function climber(a, { rungs: { z, x, gap, y = 0 }, hands = 5, lean = 16, 
     return Math.abs(at % 2) === (side === 'l' ? 0 : 1) ? at : at + 1;
   };
   return (k) => {
+    a.free = null; // both hands hold on
     const S = a.root.scale.y;
     const n = Math.floor(k + 1e-6);
     const u = Math.max(0, k - n);
@@ -244,7 +173,8 @@ export function climber(a, { rungs: { z, x, gap, y = 0 }, hands = 5, lean = 16, 
 //   seed    another number for each person, or a family blinks together
 //   breath  1 is quiet; more after running or crying
 // and at each moment:
-//   mouth   a shape for speech (mouths() in montage/acting.js); null leaves the pose's own
+//   mouth   a shape for speech (mouths() in montage/acting.js); null leaves the pose's own,
+//           'pause' only closes one that stands open to talk
 //   look    where the eyes go, instead of the pose's own look
 //   nod, yaw, lean   degrees added to the head
 //   wag     0 to 1, for a tail
@@ -277,6 +207,7 @@ export function wags(a, t, k = 1, { up = GLAD_TAIL, times = 2.4 } = {}) {
   });
 }
 
+const TALKS = new Set(['AI', 'E', 'S', 'L', 'FV', 'U']);
 export function alive(a, { seed = 1, breath = 1 } = {}) {
   const { rig } = a.info;
   const human = rig.index['upperarm.l'] !== undefined;
@@ -327,6 +258,15 @@ export function alive(a, { seed = 1, breath = 1 } = {}) {
     const air = Math.sin((t / length + seed * 0.37) * Math.PI * 2) * breath * (1 - 0.7 * pant);
     const gasp = Math.sin(t * (human ? 1.5 : 2.6) * Math.PI * 2) * pant;
     if (rig.index.chest !== undefined) add('chest', -0.8 * air - 1.3 * gasp, 0, 0, 0.005 * (1 + air) + 0.006 * gasp);
+    // Arms that lie on nothing are carried by the breath and are never quite still (moves.js says which).
+    if (human && a.free) for (const [side, d] of [['l', 1], ['r', -1]]) {
+      const w = a.free[side] * k;
+      if (w < 0.01) continue;
+      const late = Math.sin((t / length + seed * 0.37 - 0.09) * Math.PI * 2) * breath;
+      add(`upperarm.${side}`, 0.7 * sway(t, seed + 9 + d) * w, 0, d * (0.55 * late + 0.5 * sway(t, seed + 13 + d)) * w);
+      add(`lowerarm.${side}`, (0.9 * sway(t - 0.25, seed + 9 + d) - 0.5 * late) * w, 0, 0);
+      add(`hand.${side}`, 1.3 * sway(t - 0.45, seed + 9 + d) * w, 0, 0);
+    }
     add('head', nod + 0.8 * sway(t, seed) * k + 0.5 * air + 1.6 * gasp, yaw + 1.3 * sway(t, seed + 3) * k, lean + 0.7 * sway(t, seed + 6) * k);
     tail.forEach((n, i) => {
       const angle = 4 * Math.sin((t * 0.23 - i * 0.13 + seed) * Math.PI * 2) * k + 13 * wag * Math.sin((t * 2.3 - i * 0.09) * Math.PI * 2);
@@ -343,7 +283,9 @@ export function alive(a, { seed = 1, breath = 1 } = {}) {
     const wander = [0, 1].map((i) => (chance(seed + 11 + i, step) - 0.5) * (i ? 0.08 : 0.16) * k);
     const ear = since(flicks, t) < 0.16 ? Math.floor(t) % 2 : -1;
     const gasps = human && pant > 0.3 && base.mouth === 'O' && gasp < 0 ? 'U' : base.mouth; // it opens and nearly closes with each short breath
-    const speaks = mouth ? { mouth } : { mouth: gasps, smile: base.smile, jaw: base.jaw === undefined ? undefined : base.jaw + 0.12 * (gasp - pant) };
+    // While the voice waits a mouth that stands open to talk closes; a smile or a gasp stays.
+    const says = mouth === 'pause' && !TALKS.has(base.mouth) ? null : mouth;
+    const speaks = says ? { mouth: says } : { mouth: gasps, smile: base.smile, jaw: base.jaw === undefined ? undefined : base.jaw + 0.12 * (gasp - pant) };
     a.face.set({ open: base.open * shut, look: (look ?? base.look).map((v, i) => v + wander[i]), ...speaks, ...(base.ears && !human ? { ears: base.ears.map((v, i) => v - (i === ear ? 14 * k : 0)) } : {}) });
     shown = { base, key: at(a.face.state) };
   };

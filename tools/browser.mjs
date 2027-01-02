@@ -9,6 +9,7 @@
 
 import { chromium } from 'playwright-core';
 import { startServer } from './serve.mjs';
+import { chromeArgs } from './system.mjs';
 import { turn } from './turn.mjs';
 
 export async function openBrowser() {
@@ -17,7 +18,7 @@ export async function openBrowser() {
   const browser = await chromium.launch({
     channel: 'chrome',
     headless: true,
-    args: ['--force-color-profile=srgb', '--hide-scrollbars', '--font-render-hinting=none', '--ignore-gpu-blocklist', '--use-angle=metal'],
+    args: chromeArgs(),
   });
   return { browser, server, base: `http://127.0.0.1:${server.address().port}` };
 }

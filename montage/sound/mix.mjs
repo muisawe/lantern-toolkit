@@ -3,6 +3,16 @@
 // The voice comes first. We know exactly when somebody speaks, so everything else
 // steps back a moment before the first word and returns after the last one. No
 // compressor has to guess.
+//
+// Every spoken line is cleaned a little (clean.mjs), what sounds at home or in a well is answered by
+// that place (room.mjs), and an effect is heard from the side where its thing is seen (`way`, from
+// film.sides()). Voices always come from the middle, and the story is told without an echo.
+//
+// What is left alone:
+//   - words recited in Arabic: the recording as it is, and silence round it
+//   - a line that names Allah, the Qur'an, a prophet or an angel: no echo, and whatever sounds
+//     beside it stays in the middle and dry
+//   - story shots with `sacred`: the same
 
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -10,7 +20,9 @@ import { existsSync, unlinkSync } from 'node:fs';
 import { ROOT } from '../../tools/serve.mjs';
 import { voicePath } from '../../tools/timing.mjs';
 import { RATE, db, readSound, seconds, writeSound } from './wave.mjs';
-import { LIMITS } from '../rules.js';
+import { BETWEEN, LIMITS, NAMED, PLAIN } from '../rules.js';
+import { clean } from './clean.mjs';
+import { echo } from './room.mjs';
 
 const M = LIMITS.sound;
 const files = new Map();
@@ -27,6 +39,8 @@ export function soundFile(name) {
   if (/\.\w+$/.test(name) && existsSync(other)) return other;
   throw new Error(`No sound "${name}". Run: node montage/tools/kit.mjs`);
 }
+
+export const soundLength = (name) => load(soundFile(name)).length / RATE;
 
 // Average level while sound is present, so that quiet recordings and loud ones meet.
 function loudness(x) {
@@ -58,20 +72,51 @@ function room(length, talk, low, before, after) {
   return g;
 }
 
-export function mix(sheet, { voices, out }) {
+// plain: no cleaning, no echo and no sides, to hear what they do.
+export function mix(sheet, { voices, out, plain = false }) {
   const length = seconds(sheet.duration);
   const left = new Float32Array(length);
   const right = new Float32Array(length);
-  const lay = (x, at, gain, pan = 0) => {
+  // pan: -1 to 1, or a way: [[seconds from the start of the sound, pan], ...]
+  // send: what the place hears of it
+  const lay = (x, at, gain, pan = 0, send = null, louder = 1) => {
     const from = seconds(at);
-    const l = Math.cos(((pan + 1) * Math.PI) / 4) * Math.SQRT2;
-    const r = Math.sin(((pan + 1) * Math.PI) / 4) * Math.SQRT2;
-    for (let i = Math.max(0, -from); i < x.length && from + i < length; i++) {
+    const way = typeof pan === 'number' ? [[0, pan]] : pan;
+    let k = 0;
+    let [l, r] = [0, 0];
+    for (let i = Math.max(0, -from), first = true; i < x.length && from + i < length; i++) {
+      if (first || (way.length > 1 && i % 32 === 0)) {
+        first = false;
+        const t = i / RATE;
+        while (k < way.length - 1 && t > way[k + 1][0]) k++;
+        const [[t0, a], [t1, b]] = [way[k], way[Math.min(k + 1, way.length - 1)]];
+        const p = t1 > t0 ? a + (b - a) * Math.min(1, Math.max(0, (t - t0) / (t1 - t0))) : a;
+        l = Math.cos(((p + 1) * Math.PI) / 4) * Math.SQRT2;
+        r = Math.sin(((p + 1) * Math.PI) / 4) * Math.SQRT2;
+      }
       const g = typeof gain === 'function' ? gain(from + i, i) : gain;
       left[from + i] += x[i] * g * l;
       right[from + i] += x[i] * g * r;
+      if (send) send[from + i] += x[i] * g * louder;
     }
   };
+
+  const shots = new Map(sheet.shots.map((s) => [s.id, s]));
+  const words = new Map((sheet.lines ?? []).map((l) => [l.id, l.text]));
+  const said = (cue) => cue.recited || NAMED.test(words.get(cue.id) ?? '') || PLAIN.test(words.get(cue.id) ?? '');
+  const holy = sheet.cues.filter(said).map((c) => [c.start, c.start + c.dur]);
+  const alone = (x) => {
+    const s = shots.get(x.shot);
+    const ends = x.at + soundLength(x.name); // one that began before such a line may still be heard in it
+    return (s?.sacred && s.world !== 'home') || holy.some(([a, b]) => ends > a && x.at < b);
+  };
+  const places = new Map(); // what each place hears
+  const hears = (name) => {
+    if (!name) return null;
+    if (!places.has(name)) places.set(name, new Float32Array(length));
+    return places.get(name);
+  };
+  const told = { cleaned: 0, sides: 0, answered: 0, alone: [] }; // alone: the effects that were left in the middle and dry
 
   const missing = [];
   const talk = [];
@@ -82,8 +127,12 @@ export function mix(sheet, { voices, out }) {
       missing.push(cue.id);
       continue;
     }
-    const x = load(file);
-    lay(x, cue.start, db(M.voice - loudness(x)));
+    if (cue.recited && !plain) continue; // last of all, below
+    const x = plain ? load(file) : clean(load(file));
+    const shot = shots.get(cue.shot);
+    const here = !plain && shot?.world === 'home' && !said(cue) ? hears(shot.echo) : null;
+    lay(x, cue.start, db(M.voice - loudness(x)), 0, here, db(M.echoOfVoice));
+    if (!plain) told.cleaned++;
   }
 
   const beds = room(length, talk, db(M.bedUnderVoice), 0.35, 0.8);
@@ -101,7 +150,46 @@ export function mix(sheet, { voices, out }) {
       lay(long, s.at, (at, i) => g * beds[at] * Math.min(1, i / opening, (long.length - i) / fade), s.pan);
     } else {
       const g = db(M.effect - loudness(x) + (s.gain ?? 0));
-      lay(x, s.at, (at) => g * (s.over ? 1 : small[at]), s.pan);
+      const still = plain || alone(s);
+      const here = still || BETWEEN.includes(s.name) ? null : hears(shots.get(s.shot)?.echo);
+      const pan = plain ? s.pan : still ? 0 : s.pan ?? s.way?.map(([t, p]) => [t, p * M.side]);
+      lay(x, s.at, (at) => g * (s.over ? 1 : small[at]), pan, here);
+      if (!plain && still) told.alone.push(s);
+      if (here) told.answered++;
+      if (!plain && typeof pan === 'object') told.sides++;
+    }
+  }
+
+  // The places answer. An echo does not follow us out of its place, and is not there beside holy words.
+  for (const [name, heard] of places) {
+    const [l, r] = echo(heard, name);
+    const open = new Float32Array(length);
+    const leaves = seconds(0.3);
+    for (const s of sheet.shots) {
+      if (s.echo !== name) continue;
+      const [a, b] = [seconds(s.start), seconds(s.stop)];
+      for (let i = a; i < Math.min(length, b + leaves); i++) open[i] = Math.max(open[i], i < b ? 1 : 1 - (i - b) / leaves);
+    }
+    const quiet = room(length, holy, 0, 0.2, 0.2);
+    for (let i = 0; i < length; i++) {
+      left[i] += l[i] * open[i] * quiet[i];
+      right[i] += r[i] * open[i] * quiet[i];
+    }
+  }
+
+  // Nothing at all sounds with words recited in Arabic, not even the end of a sound before them.
+  const recited = plain ? [] : sheet.cues.filter((c) => c.recited);
+  if (recited.length) {
+    const hush = room(length, recited.map((c) => [c.start, c.start + c.dur]), 0, 0.25, 0.25);
+    for (let i = 0; i < length; i++) {
+      left[i] *= hush[i];
+      right[i] *= hush[i];
+    }
+    for (const cue of recited) {
+      const file = voicePath(voices, cue.id);
+      if (!existsSync(file)) continue; // already told above
+      const x = load(file);
+      lay(x, cue.start, db(M.voice - loudness(x)));
     }
   }
 
@@ -126,7 +214,7 @@ export function mix(sheet, { voices, out }) {
   const done = spawnSync('ffmpeg', ['-y', '-v', 'error', '-i', raw, '-af', `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${db(M.truePeak - 0.3).toFixed(4)}:attack=4:release=60:level=0,aresample=${RATE}`, '-ar', String(RATE), out], { encoding: 'utf8' });
   if (done.status !== 0) throw new Error(`Mix failed: ${done.stderr}`);
   unlinkSync(raw);
-  return { missing, ...measure(out) };
+  return { missing, ...told, ...measure(out) };
 }
 
 export function measure(file) {

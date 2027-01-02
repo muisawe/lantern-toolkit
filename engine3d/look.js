@@ -5,6 +5,9 @@
 // rim of light on the side away from the key, which lifts it off the set.
 
 import { THREE } from './kit.js';
+import { FOLDS, withFolds } from './folds.js';
+import { grainOf } from './grain.js';
+import { IN_WAY, LAMP, shadedLights } from './lampshade.js';
 
 // ------------------------------------------------------------------ shader additions
 const DIRECT = 'reflectedLight.directDiffuse += irradiance * diffuseBRDF * ( 1.0 - F );';
@@ -24,7 +27,6 @@ export function rimLight({ color = '#FFFFFF', strength = 0.5, power = 2.6, from 
 // they become too small to draw.
 const KNIT = `
 	uniform vec3 knit; // stitch size, where the sleeves begin, height of the arms
-	varying vec3 vRest;
 	float stitch( vec2 q ) {
 		// Two slanted loops side by side make one V.
 		float side = abs( fract( q.x ) - 0.5 );
@@ -56,12 +58,18 @@ const KNIT = `
 
 // pattern: { name, code } where code defines vec3 patterned( vec3 colour, vec3 rest ),
 // a drawing on the cloth in the character's rest pose.
-function enrich(material, rim, { wrap = null, rimScale = 1, knit = null, pattern = null } = {}) {
+// grain: what it is made of, seen from close by (grain.js).
+// lit: always takes the light of the lantern, whoever stands in the way, and hardly any shade from its own folds.
+function enrich(material, rim, { wrap = null, rimScale = 1, knit = null, pattern = null, grain = null, lit = false } = {}) {
+  grain = grainOf(grain);
+  if (grain?.anisotropy) material.anisotropy = grain.anisotropy;
   const own = { rimScale: { value: rimScale }, wrapWidth: { value: new THREE.Vector3(...(wrap || [0, 0, 0])) } };
   if (knit) own.knit = { value: new THREE.Vector3(knit.size, knit.split, knit.arm) };
   material.onBeforeCompile = (shader) => {
-    Object.assign(shader.uniforms, rim, own);
-    let f = shader.fragmentShader;
+    Object.assign(shader.uniforms, rim, own, FOLDS, lit ? {} : LAMP, grain?.uniforms);
+    let f = withFolds(shader.fragmentShader, lit ? 0.3 : 1);
+    // The way from the flame, in the world: the material knows only where the eye sees the point.
+    if (!lit) f = f.replace('#include <common>', `#include <common>\n${IN_WAY}`).replace('#include <lights_fragment_begin>', shadedLights('( - vViewPosition - ( viewMatrix * vec4( lampAt.xyz, 1.0 ) ).xyz ) * mat3( viewMatrix )'));
     let lights = THREE.ShaderChunk.lights_physical_pars_fragment;
     if (wrap) {
       if (!lights.includes(DIRECT)) throw new Error('three.js changed its light function: update look.js');
@@ -73,11 +81,15 @@ function enrich(material, rim, { wrap = null, rimScale = 1, knit = null, pattern
 	reflectedLight.directDiffuse += past * past * directLight.color * diffuseBRDF * ( 1.0 - F );`
       );
     }
-    f = f.replace('#include <lights_physical_pars_fragment>', `uniform vec3 wrapWidth;\n${lights}${knit ? KNIT : ''}${pattern ? `\n${knit ? '' : 'varying vec3 vRest;'}\n${pattern.code}` : ''}`);
-    if (knit || pattern) {
+    f = f.replace('#include <lights_physical_pars_fragment>', `uniform vec3 wrapWidth;\n${lights}${knit || pattern || grain ? '\nvarying vec3 vRest;' : ''}${knit ? KNIT : ''}${pattern ? `\n${pattern.code}` : ''}${grain ? grain.pars : ''}`);
+    if (knit || pattern || grain) {
       shader.vertexShader = shader.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vRest;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = position;');
       if (knit) f = f.replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nnormal = knitted( normal, - vViewPosition );');
       if (pattern) f = f.replace('#include <color_fragment>', '#include <color_fragment>\ndiffuseColor.rgb = patterned( diffuseColor.rgb, vRest );');
+    }
+    if (grain) {
+      shader.vertexShader = grain.vertex(shader.vertexShader);
+      f = grain.fragment(f);
     }
     f = f.replace(
       '#include <opaque_fragment>',
@@ -91,33 +103,33 @@ function enrich(material, rim, { wrap = null, rimScale = 1, knit = null, pattern
     );
     shader.fragmentShader = `uniform vec3 rimColor;\nuniform float rimStrength;\nuniform float rimPower;\nuniform vec3 rimFrom;\nuniform float rimScale;\n${f}`;
   };
-  material.customProgramCacheKey = () => `look-${wrap ? 'wrap' : 'plain'}-${knit ? 'knit' : 'smooth'}-${pattern ? pattern.name : ''}`;
+  material.customProgramCacheKey = () => `look-${lit ? 'lit-' : ''}${wrap ? 'wrap' : 'plain'}-${knit ? 'knit' : 'smooth'}-${pattern ? pattern.name : ''}-${grain ? grain.name : ''}`;
   return material;
 }
 
 // ------------------------------------------------------------------ materials
 // kinds: skin, hair, knit, cloth, felt, glossy, metal, eye
-export function material(kind, rim, { knit = null, pattern = null, ...options } = {}) {
+export function material(kind, rim, { knit = null, pattern = null, grain = null, ...options } = {}) {
   const base = { vertexColors: true, metalness: 0, ...options };
   switch (kind) {
     case 'skin':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.58, specularIntensity: 0.55, sheen: 0.25, sheenRoughness: 0.6, sheenColor: '#FF9E80', ...base }), rim, { wrap: [0.42, 0.2, 0.14], rimScale: 0.9 });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.58, specularIntensity: 0.55, sheen: 0.25, sheenRoughness: 0.6, sheenColor: '#FF9E80', ...base }), rim, { wrap: [0.42, 0.2, 0.14], rimScale: 0.9, grain, lit: true });
     case 'hair':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.5, specularIntensity: 0.7, sheen: 0.4, sheenRoughness: 0.45, sheenColor: '#A8785A', ...base }), rim, { wrap: [0.2, 0.18, 0.16], rimScale: 1.25 });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.5, specularIntensity: 0.7, sheen: 0.4, sheenRoughness: 0.45, sheenColor: '#A8785A', ...base }), rim, { wrap: [0.2, 0.18, 0.16], rimScale: 1.25, grain });
     case 'beard':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.85, specularIntensity: 0.3, sheen: 0.5, sheenRoughness: 0.7, sheenColor: '#FFFFFF', ...base }), rim, { wrap: [0.4, 0.36, 0.32] });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.85, specularIntensity: 0.3, sheen: 0.5, sheenRoughness: 0.7, sheenColor: '#FFFFFF', ...base }), rim, { wrap: [0.4, 0.36, 0.32], grain });
     case 'knit':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.95, specularIntensity: 0.2, sheen: 0.15, sheenRoughness: 0.5, sheenColor: '#BFD0FF', ...base }), rim, { wrap: [0.25, 0.22, 0.2], knit, pattern });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.95, specularIntensity: 0.2, sheen: 0.15, sheenRoughness: 0.5, sheenColor: '#BFD0FF', ...base }), rim, { wrap: [0.25, 0.22, 0.2], knit, pattern, grain });
     case 'fur':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.9, specularIntensity: 0.25, sheen: 0.8, sheenRoughness: 0.5, sheenColor: '#FFD3A0', ...base }), rim, { wrap: [0.38, 0.28, 0.22], rimScale: 1.2 });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.9, specularIntensity: 0.25, sheen: 0.8, sheenRoughness: 0.5, sheenColor: '#FFD3A0', ...base }), rim, { wrap: [0.38, 0.28, 0.22], rimScale: 1.2, grain });
     case 'felt':
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 1, specularIntensity: 0.15, sheen: 0.4, sheenRoughness: 0.6, sheenColor: '#E8C3A0', ...base }), rim, { wrap: [0.2, 0.18, 0.16] });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 1, specularIntensity: 0.15, sheen: 0.4, sheenRoughness: 0.6, sheenColor: '#E8C3A0', ...base }), rim, { wrap: [0.2, 0.18, 0.16], grain });
     case 'glossy':
       return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.32, clearcoat: 0.5, clearcoatRoughness: 0.2, ...base }), rim, { rimScale: 0.7 });
     case 'metal':
       return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.34, ...base, metalness: 0.85 }), rim, { rimScale: 0.6 });
     default:
-      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.88, specularIntensity: 0.25, sheen: 0.14, sheenRoughness: 0.5, sheenColor: '#FFFFFF', ...base }), rim, { wrap: [0.22, 0.2, 0.18] });
+      return enrich(new THREE.MeshPhysicalMaterial({ roughness: 0.88, specularIntensity: 0.25, sheen: 0.14, sheenRoughness: 0.5, sheenColor: '#FFFFFF', ...base }), rim, { wrap: [0.22, 0.2, 0.18], grain });
   }
 }
 

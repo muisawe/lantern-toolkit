@@ -19,11 +19,11 @@
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
 import { inflateSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import * as THREE from 'three';
 import { tone } from './paint.js';
+import { asPng } from '../tools/system.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -129,9 +129,9 @@ function read(file) {
       if (decoded) return decoded;
     }
     if (!image.uri || image.uri.startsWith('data:')) return null;
-    // Anything else is converted by macOS first.
+    // Anything else is converted first.
     const temp = path.join(path.dirname(file), `.${path.basename(image.uri)}.png`);
-    execFileSync('sips', ['-s', 'format', 'png', path.join(path.dirname(file), decodeURIComponent(image.uri)), '--out', temp], { stdio: 'ignore' });
+    asPng(path.join(path.dirname(file), decodeURIComponent(image.uri)), temp);
     bytes = readFileSync(temp);
     return png(bytes);
   });
